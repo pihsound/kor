@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>어문규정 핵심 암기 리스트 | 2019~2025 기출 완전 분석</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f7f6f2;
+  --bg2: #ffffff;
+  --bg3: #f0ede6;
+  --border: #e2ddd6;
+  --border2: #d0cab8;
+  --text: #1a1614;
+  --text2: #5a5149;
+  --text3: #9b8f82;
+  --red: #c0392b;
+  --red-bg: #fdf2f0;
+  --red-border: #f5c6c0;
+  --green: #1a7a4a;
+  --green-bg: #f0faf4;
+  --green-border: #b8e8cc;
+  --blue: #1a4a8a;
+  --blue-bg: #f0f4fc;
+  --blue-border: #b8ccf0;
+  --orange: #b85000;
+  --orange-bg: #fdf7f0;
+  --orange-border: #f0d4b0;
+  --purple: #5a1a8a;
+  --purple-bg: #f8f0fc;
+  --purple-border: #ddb8f0;
+  --yellow: #8a6000;
+  --yellow-bg: #fdfaf0;
+  --yellow-border: #f0e4b0;
+  --tag-h: 22px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 0 80px;
+}
+
+/* ── HEADER ── */
+header {
+  background: var(--text);
+  color: #f7f6f2;
+  padding: 40px 36px 32px;
+  position: relative;
+  overflow: hidden;
+}
+header::after {
+  content: '어문규정';
+  position: absolute;
+  right: -20px; bottom: -24px;
+  font-size: 90px; font-weight: 900;
+  color: rgba(255,255,255,0.04);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.h-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.7);
+  font-size: 11px; font-weight: 700;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  padding: 4px 12px; border-radius: 4px;
+  margin-bottom: 18px;
+}
+h1 { font-size: 28px; font-weight: 900; line-height: 1.25; margin-bottom: 10px; }
+h1 span { color: #f0c860; }
+.h-sub { font-size: 13px; color: rgba(255,255,255,0.55); margin-bottom: 22px; }
+.h-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.h-tag {
+  padding: 5px 12px; border-radius: 100px;
+  font-size: 12px; font-weight: 600;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.75);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ── PROGRESS BAR ── */
+.progress-bar {
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 36px;
+  display: flex; align-items: center; gap: 16px;
+  position: sticky; top: 0; z-index: 100;
+  backdrop-filter: blur(8px);
+  flex-wrap: wrap;
+}
+.prog-label { font-size: 12px; color: var(--text3); font-weight: 600; white-space: nowrap; }
+.prog-track { flex: 1; min-width: 120px; height: 6px; background: var(--bg3); border-radius: 100px; overflow: hidden; }
+.prog-fill { height: 100%; background: linear-gradient(90deg, #1a7a4a, #2ecc71); border-radius: 100px; transition: width 0.5s ease; }
+.prog-count { font-size: 12px; font-family: 'JetBrains Mono', monospace; font-weight: 700; color: var(--green); white-space: nowrap; }
+.reset-btn {
+  font-size: 11px; padding: 5px 12px; border-radius: 6px;
+  background: var(--bg3); border: 1px solid var(--border2);
+  color: var(--text2); cursor: pointer; font-family: inherit;
+  transition: all 0.2s;
+}
+.reset-btn:hover { background: var(--border); }
+
+/* ── SECTION TITLE ── */
+.section-wrap { padding: 32px 36px 0; }
+.section-title {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--text);
+}
+.sec-icon {
+  width: 36px; height: 36px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 17px; flex-shrink: 0;
+}
+.sec-num {
+  font-size: 10px; font-weight: 900;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: var(--text3); margin-bottom: 2px;
+}
+h2 { font-size: 17px; font-weight: 900; }
+.sec-count {
+  margin-left: auto;
+  font-size: 11px; font-family: 'JetBrains Mono', monospace;
+  font-weight: 700; color: var(--text3);
+  background: var(--bg3); padding: 3px 10px; border-radius: 100px;
+}
+
+/* ── CATEGORY HEADER ── */
+.cat-header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; margin: 16px 0 10px;
+  border-radius: 8px; font-size: 13px; font-weight: 700;
+  border: 1px solid;
+}
+
+/* ── CARD GRID ── */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 6px; }
+.cards-3 { grid-template-columns: 1fr 1fr 1fr; }
+.cards-1 { grid-template-columns: 1fr; }
+
+/* ── FLASHCARD ── */
+.card {
+  background: var(--bg2);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: all 0.18s;
+  position: relative;
+  user-select: none;
+}
+.card:hover { border-color: var(--border2); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.card.done {
+  background: var(--green-bg);
+  border-color: var(--green-border);
+}
+.card.done::after {
+  content: '✓';
+  position: absolute; top: 10px; right: 12px;
+  color: var(--green); font-size: 14px; font-weight: 900;
+}
+.card-q {
+  font-size: 13px; font-weight: 700; margin-bottom: 8px;
+  display: flex; align-items: flex-start; gap: 8px;
+}
+.wrong-mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 18px; height: 18px; border-radius: 4px;
+  background: var(--red-bg); border: 1px solid var(--red-border);
+  color: var(--red); font-size: 10px; font-weight: 900;
+  flex-shrink: 0; margin-top: 1px;
+}
+.right-mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 18px; height: 18px; border-radius: 4px;
+  background: var(--green-bg); border: 1px solid var(--green-border);
+  color: var(--green); font-size: 10px; font-weight: 900;
+  flex-shrink: 0; margin-top: 1px;
+}
+.word { font-size: 17px; font-weight: 900; letter-spacing: -0.3px; }
+.word .wrong { color: var(--red); text-decoration: line-through; }
+.word .right { color: var(--green); }
+.arrow { color: var(--text3); font-size: 13px; margin: 0 4px; }
+.tip {
+  font-size: 11px; color: var(--text2);
+  margin-top: 6px; line-height: 1.6;
+  padding-top: 8px; border-top: 1px solid var(--border);
+}
+.tip strong { color: var(--text); }
+.tag {
+  display: inline-block; height: var(--tag-h); line-height: var(--tag-h);
+  padding: 0 8px; border-radius: 4px;
+  font-size: 10px; font-weight: 700;
+  margin-right: 4px; margin-bottom: 2px;
+}
+.tag-year { background: #1a1614; color: #f7f6f2; }
+.tag-warn { background: var(--red-bg); border: 1px solid var(--red-border); color: var(--red); }
+.tag-ok { background: var(--green-bg); border: 1px solid var(--green-border); color: var(--green); }
+.tag-tip { background: var(--blue-bg); border: 1px solid var(--blue-border); color: var(--blue); }
+
+/* ── RULE BOX ── */
+.rule-box {
+  background: var(--yellow-bg);
+  border: 1.5px solid var(--yellow-border);
+  border-radius: 10px; padding: 14px 16px;
+  margin-bottom: 10px;
+}
+.rule-title { font-size: 12px; font-weight: 900; color: var(--yellow); margin-bottom: 8px; }
+.rule-body { font-size: 13px; line-height: 1.8; color: var(--text2); }
+.rule-body strong { color: var(--text); }
+.rule-body .r { color: var(--red); font-weight: 700; }
+.rule-body .g { color: var(--green); font-weight: 700; }
+.rule-body .b { color: var(--blue); font-weight: 700; }
+
+/* ── TABLE ── */
+.mini-table { width: 100%; border-collapse: collapse; font-size: 12px; margin: 8px 0; }
+.mini-table th {
+  background: var(--bg3); padding: 7px 10px;
+  text-align: left; font-weight: 700; font-size: 11px;
+  letter-spacing: 0.3px; color: var(--text2);
+  border-bottom: 1px solid var(--border);
+}
+.mini-table td {
+  padding: 7px 10px; border-bottom: 1px solid rgba(226,221,214,0.6);
+  vertical-align: top;
+}
+.mini-table tr:last-child td { border-bottom: none; }
+.mini-table .wrong-cell { color: var(--red); font-weight: 700; text-decoration: line-through; }
+.mini-table .right-cell { color: var(--green); font-weight: 700; }
+.mini-table .note-cell { color: var(--text3); font-size: 11px; }
+
+/* ── DIVIDER ── */
+.divider { height: 1px; background: var(--border); margin: 24px 0; }
+
+/* ── QUIZ MODE ── */
+.quiz-hint {
+  display: none;
+  font-size: 12px; color: var(--text3);
+  text-align: center; padding: 8px;
+  border-top: 1px dashed var(--border); margin-top: 6px;
+}
+.card:hover .quiz-hint { display: block; }
+
+/* ── STICKY SECTION NAV ── */
+.section-nav {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  padding: 14px 36px; background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 60px; z-index: 99;
+}
+.nav-btn {
+  font-size: 11px; font-weight: 700;
+  padding: 5px 12px; border-radius: 100px;
+  background: var(--bg3); border: 1px solid var(--border2);
+  color: var(--text2); cursor: pointer; font-family: inherit;
+  text-decoration: none; transition: all 0.15s;
+}
+.nav-btn:hover { background: var(--text); color: #f7f6f2; border-color: var(--text); }
+
+/* ── FREQUENCY BADGE ── */
+.freq {
+  display: inline-flex; align-items: center; gap: 3px;
+  font-size: 10px; font-weight: 900;
+  padding: 2px 7px; border-radius: 100px; margin-left: 6px;
+  vertical-align: middle;
+}
+.freq-3 { background: #c0392b; color: #fff; }
+.freq-2 { background: #e67e22; color: #fff; }
+.freq-1 { background: #95a5a6; color: #fff; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  header, .section-wrap { padding-left: 20px; padding-right: 20px; }
+  .section-nav { padding: 10px 20px; top: 54px; }
+  .progress-bar { padding: 12px 20px; top: 0; }
+  .cards, .cards-3 { grid-template-columns: 1fr; }
+  h1 { font-size: 22px; }
+}
+
+@media print {
+  .progress-bar, .section-nav, .reset-btn { display: none; }
+  .card { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header>
+  <div class="h-badge">📋 기출 기반 암기 리스트 2025 Edition</div>
+  <h1>어문규정 <span>핵심 패턴</span> 암기 리스트</h1>
+  <p class="h-sub">2019~2025 국회직·군무원 9급 기출 14개 시험지 전수 분석 · 실제 출제 단어 100% 반영</p>
+  <div class="h-tags">
+    <span class="h-tag">📝 맞춤법 · 어간 활용</span>
+    <span class="h-tag">🔤 표준어 · 비표준어</span>
+    <span class="h-tag">🌍 외래어 표기</span>
+    <span class="h-tag">〰️ 띄어쓰기 의존명사</span>
+    <span class="h-tag">🔡 로마자 표기법</span>
+    <span class="h-tag">🔊 표준 발음 · 사이시옷</span>
+  </div>
+</header>
+
+<!-- ═══ PROGRESS BAR ═══ -->
+<div class="progress-bar">
+  <span class="prog-label">학습 진도</span>
+  <div class="prog-track"><div class="prog-fill" id="progFill" style="width:0%"></div></div>
+  <span class="prog-count"><span id="progNum">0</span> / <span id="progTotal">0</span></span>
+  <button class="reset-btn" onclick="resetAll()">↺ 초기화</button>
+</div>
+
+<!-- ═══ SECTION NAV ═══ -->
+<nav class="section-nav">
+  <a class="nav-btn" href="#sec1">① 맞춤법·어간활용</a>
+  <a class="nav-btn" href="#sec2">② 표준어·비표준어</a>
+  <a class="nav-btn" href="#sec3">③ 외래어 표기</a>
+  <a class="nav-btn" href="#sec4">④ 띄어쓰기</a>
+  <a class="nav-btn" href="#sec5">⑤ 로마자 표기</a>
+  <a class="nav-btn" href="#sec6">⑥ 표준 발음</a>
+  <a class="nav-btn" href="#sec7">⑦ 사이시옷</a>
+</nav>
+
+<!-- ════════════════════════════════════ -->
+<!-- ① 맞춤법·어간 활용 -->
+<!-- ════════════════════════════════════ -->
+<div class="section-wrap" id="sec1">
+  <div class="section-title">
+    <div class="sec-icon" style="background:#fdf2f0;">📝</div>
+    <div>
+      <div class="sec-num">Section 01</div>
+      <h2>맞춤법 · 어간 활용 <span class="freq freq-3">★★★ 최빈출</span></h2>
+    </div>
+    <span class="sec-count">32항목</span>
+  </div>
+
+  <!-- 받치다/받히다/바치다 계열 -->
+  <div class="cat-header" style="background:var(--red-bg); border-color:var(--red-border); color:var(--red);">
+    ⚠️ 혼동 1순위 — 받치다 / 받히다 / 바치다 / 밭치다
+    <span class="tag tag-year">2025 국회직 출제</span>
+  </div>
+  <div class="rule-box">
+    <div class="rule-title">📌 구별 원리</div>
+    <div class="rule-body">
+      <span class="g">받치다</span> = 아래서 떠받침 (우산을 받치다, 설움에 <span class="g">받쳐</span> 울다)<br>
+      <span class="b">받히다</span> = '받다'의 피동 — 받음을 당함 (소에게 <span class="b">받혔다</span>)<br>
+      <span class="r">바치다</span> = 드리다·헌납 (신에게 제물을 <span class="r">바치다</span>)<br>
+      <span class="g">밭치다</span> = 체로 거르다 (국물을 <span class="g">밭쳐</span> 내다)
+    </div>
+  </div>
+
+  <!-- 어간 활용 헷갈리는 단어들 -->
+  <div class="cat-header" style="background:var(--orange-bg); border-color:var(--orange-border); color:var(--orange);">
+    🔧 어간 활용 오류 빈출 TOP 12
+    <span class="tag tag-year">매년 출제</span>
+  </div>
+  <div class="cards">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">담궈</span> <span class="arrow">→</span> <span class="right">담가</span></div>
+      <div class="tip">어간 '담그-' + '-아' → 담가. <strong>'담구다'는 비표준어.</strong><br>예: 미역을 물에 <strong>담가</strong> 두고</div>
+      <div class="quiz-hint">클릭하여 완료 표시</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">쇄서</span> <span class="arrow">→</span> <span class="right">쇠어서</span></div>
+      <div class="tip">어간 '쇠-' + '-어서' → 쇠어서. <strong>'쇄다'는 비표준어.</strong><br>예: 생일을 잘 <strong>쇠어서</strong> 고맙네</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">안쳤다</span> <span class="arrow">→</span> <span class="right">앉혔다</span></div>
+      <div class="tip">밥을 솥에 <strong>앉혔다</strong>(올려놓다). '안치다'는 없는 표기.<br>※ '안치다'(안쪽에 치다) ≠ '앉히다'</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">붙였다 (떼어)</span> <span class="arrow">→</span> <span class="right">붙었다</span></div>
+      <div class="tip"><strong>붙이다</strong>(접촉시키다) vs <strong>붙다</strong>(들러붙다)<br>경례를 올려<strong>붙였다</strong> ✗ → 올려<strong>붙었다</strong> (자동사)</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">번번히</span> <span class="arrow">→</span> <span class="right">번번이</span></div>
+      <div class="tip">부사형 접미사: 어근이 'ㅎ'받침 없으면 <strong>-이</strong>. 번번이, 다달이, 일일이<br>어근이 'ㅎ'받침이면 → 히: 깨끗이 ✗ → 깨끗이 ✓(이 둘 다)</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">꼼꼼이</span> <span class="arrow">→</span> <span class="right">꼼꼼히</span></div>
+      <div class="tip">'-하다' 붙는 어근 뒤에 부사 형성 시 → <strong>-히</strong><br>꼼꼼하다→<strong>꼼꼼히</strong>, 깨끗하다→<strong>깨끗이</strong>(예외!)<br><span class="tag tag-warn">2021 국회직 출제</span></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">늘리다 (고무줄)</span> <span class="arrow">→</span> <span class="right">늘이다</span></div>
+      <div class="tip"><strong>늘이다</strong>: 본래 길이를 길게 함 (고무줄·엿을 늘이다)<br><strong>늘리다</strong>: 수나 양을 크게 함 (수출량을 늘리다)<br><span class="tag tag-warn">2024 국회직 출제</span></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">메어</span> <span class="arrow">→</span> <span class="right">메어 (어깨에)</span></div>
+      <div class="tip">어깨에 메다 → <strong>메어</strong> (매다→매어 X)<br><strong>매다</strong>(넥타이를) vs <strong>메다</strong>(어깨에) 구분 필수<br><span class="tag tag-warn">2021 군무원 출제</span></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">씌우려</span> <span class="arrow">→</span> <span class="right">씌우려</span> ✓</div>
+      <div class="tip">씌우다(씌+우다) 활용 → 씌워, 씌우어<br>예: 누명을 <strong>씌우려</strong> 했다 (○)<br>'쓰우다'는 없는 형태</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">졸였다 (찌개)</span> <span class="arrow">→</span> <span class="right">졸였다 ✓</span></div>
+      <div class="tip"><strong>졸이다</strong>: 찌개·국물을 끓여 줄임 → <strong>졸였다</strong><br><strong>조리다</strong>: 국물에 재료를 익힘<br><span class="tag tag-warn">2020 군무원 출제</span></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">부쳤다 (두부)</span> <span class="arrow">→</span> <span class="right">부쳤다 ✓</span></div>
+      <div class="tip"><strong>부치다</strong>: 번철에 지지다, 편지를 보내다<br><strong>붙이다</strong>: 달라붙게 하다, 불을 당기다<br>두부를 <strong>부쳤다</strong> ✓ / 불을 <strong>붙였다</strong> ✓</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>잘못된 표기 → 올바른 표기</span></div>
+      <div class="word"><span class="wrong">섧고</span> <span class="arrow">→</span> <span class="right">섧고 ✓</span></div>
+      <div class="tip">서럽다 → 서럽고 / <strong>섧다</strong> → <strong>섧고</strong> (둘 다 표준어)<br>예: 지난 일이 <strong>섧고</strong> 분했다<br><span class="tag tag-warn">2022 국회직 출제</span></div>
+    </div>
+  </div>
+
+  <!-- 맞춤법 규정 활용 -->
+  <div class="cat-header" style="background:var(--blue-bg); border-color:var(--blue-border); color:var(--blue);">
+    📐 한글 맞춤법 규정 활용 (제32·39·40항)
+    <span class="tag tag-year">2023 군무원 출제</span>
+  </div>
+  <div class="rule-box">
+    <div class="rule-title">📌 제32항 — 끝모음 줄어지고 자음만 남을 때</div>
+    <div class="rule-body">어제그저께 → <span class="g">엊그저께</span> / 나중에 → <span class="g">낭중에</span>(X, 이 형태는 없음)</div>
+  </div>
+  <div class="rule-box">
+    <div class="rule-title">📌 제39항 — '-지 않-' → '-잖-' / '-하지 않-' → '-찮-'</div>
+    <div class="rule-body">그렇지 않은 → <span class="g">그렇잖은</span> / 만만하지 않다 → <span class="g">만만찮다</span><br>변변하지 않다 → <span class="g">변변찮다</span> / 괜찮다 (← 괜하지 않다)</div>
+  </div>
+  <div class="rule-box">
+    <div class="rule-title">📌 제40항 — 어간 '하'의 'ㅏ' 줄고 'ㅎ'이 거센소리로</div>
+    <div class="rule-body">연구하도록 → <span class="g">연구토록</span> / 생각하건대 → <span class="g">생각건대</span><br>흔하다 → 흔타 (X, 일상어에서는 유지) / 아무렇지도 않다 → 아무렇지도 <span class="g">않다</span></div>
+  </div>
+
+  <!-- 예에요/이에요 -->
+  <div class="cat-header" style="background:var(--purple-bg); border-color:var(--purple-border); color:var(--purple);">
+    💬 '예요' vs '이에요' — 2025 군무원 출제
+  </div>
+  <div class="cards">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">○</span><span>모음 뒤: -예요</span></div>
+      <div class="word"><span class="right">철수예요</span> <span class="arrow">/</span> <span class="right">저예요</span></div>
+      <div class="tip">받침 없는 체언 뒤: <strong>-예요</strong><br>누군가 했더니 <strong>철수예요</strong> ✓</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">○</span><span>자음 뒤: -이에요</span></div>
+      <div class="word"><span class="right">제가 한 일이 아니에요</span></div>
+      <div class="tip">받침 있는 체언 뒤: <strong>-이에요</strong><br>뭐<strong>에요</strong> ✓ (의문대명사 '뭐' 뒤) / 거<strong>에요</strong> ✗ → 거<strong>예요</strong> ✓</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ -->
+<!-- ② 표준어·비표준어 -->
+<!-- ════════════════════════════════════ -->
+<div class="section-wrap" id="sec2">
+  <div class="divider"></div>
+  <div class="section-title">
+    <div class="sec-icon" style="background:#f0faf4;">🔤</div>
+    <div>
+      <div class="sec-num">Section 02</div>
+      <h2>표준어 · 비표준어 <span class="freq freq-3">★★★ 최빈출</span></h2>
+    </div>
+    <span class="sec-count">40항목</span>
+  </div>
+
+  <div class="rule-box">
+    <div class="rule-title">📌 표준어 규정 제14항 — 준말이 표준어인 경우</div>
+    <div class="rule-body">
+      <span class="g">뒤웅박</span>(본말) ✓, <span class="g">귀찮다</span>(← 귀치 않다) ✓, <span class="g">뱀장어</span> ✓, <span class="g">장사치</span> ✓, <span class="g">똬리</span> ✓
+    </div>
+  </div>
+
+  <div class="cat-header" style="background:var(--red-bg); border-color:var(--red-border); color:var(--red);">
+    ❌ 비표준어 → ✅ 표준어 대조표 (기출 실제 출제 단어 ALL)
+  </div>
+
+  <table class="mini-table">
+    <thead><tr><th>❌ 비표준어</th><th>✅ 표준어</th><th>출제 연도</th></tr></thead>
+    <tbody>
+      <tr><td class="wrong-cell">아지랭이</td><td class="right-cell">아지랑이</td><td class="note-cell">2019 국회직</td></tr>
+      <tr><td class="wrong-cell">어저께</td><td class="right-cell">어제</td><td class="note-cell">2019 국회직</td></tr>
+      <tr><td class="wrong-cell">가벼히</td><td class="right-cell">가볍게 / 가벼이</td><td class="note-cell">2019 국회직</td></tr>
+      <tr><td class="wrong-cell">삭월세</td><td class="right-cell">사글세</td><td class="note-cell">2025 국회직</td></tr>
+      <tr><td class="wrong-cell">무릎팍</td><td class="right-cell">무릎</td><td class="note-cell">2025 국회직</td></tr>
+      <tr><td class="wrong-cell">초생달</td><td class="right-cell">초승달</td><td class="note-cell">2025 국회직</td></tr>
+      <tr><td class="wrong-cell">꼬깔모자</td><td class="right-cell">고깔모자</td><td class="note-cell">2025 국회직</td></tr>
+      <tr><td class="wrong-cell">세째</td><td class="right-cell">셋째</td><td class="note-cell">2023 국회직</td></tr>
+      <tr><td class="wrong-cell">봽다</td><td class="right-cell">뵙다</td><td class="note-cell">2024 국회직</td></tr>
+      <tr><td class="wrong-cell">섞갈리다</td><td class="right-cell">헷갈리다 / 헛갈리다</td><td class="note-cell">2024 국회직</td></tr>
+      <tr><td class="wrong-cell">가여웁다</td><td class="right-cell">가엽다 / 가엾다 (둘 다 표준)</td><td class="note-cell">2024 국회직</td></tr>
+      <tr><td class="wrong-cell">뻗정다리</td><td class="right-cell">뻗정다리 ✓ (표준어)</td><td class="note-cell">2022 군무원 헷갈리기</td></tr>
+      <tr><td class="wrong-cell">깡총깡총</td><td class="right-cell">깡충깡충</td><td class="note-cell">2022 군무원</td></tr>
+      <tr><td class="wrong-cell">발가숭이</td><td class="right-cell">발가숭이 ✓ (표준어)</td><td class="note-cell">2022 군무원</td></tr>
+      <tr><td class="wrong-cell">오뚝이</td><td class="right-cell">오뚝이 ✓ (표준어)</td><td class="note-cell">2022 군무원</td></tr>
+      <tr><td class="wrong-cell">개거품</td><td class="right-cell">거품 (개거품 ✗)</td><td class="note-cell">2023 국회직</td></tr>
+      <tr><td class="wrong-cell">고수머리</td><td class="right-cell">고수머리 ✗ → 곱슬머리</td><td class="note-cell">2023 국회직</td></tr>
+      <tr><td class="wrong-cell">꼼장어</td><td class="right-cell">꼼장어 ✓ (갯장어와 별개 표준어)</td><td class="note-cell">2023 국회직</td></tr>
+      <tr><td class="wrong-cell">하룻동안</td><td class="right-cell">하루 동안</td><td class="note-cell">2021 군무원</td></tr>
+      <tr><td class="wrong-cell">뺐겼다</td><td class="right-cell">빼앗겼다 / 뺏겼다</td><td class="note-cell">2021 군무원</td></tr>
+      <tr><td class="wrong-cell">어리버리</td><td class="right-cell">어리버리 ✓ (표준어)</td><td class="note-cell">2023 군무원</td></tr>
+      <tr><td class="wrong-cell">아무튼지</td><td class="right-cell">아무튼</td><td class="note-cell">2023 군무원</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cat-header" style="background:var(--green-bg); border-color:var(--green-border); color:var(--green); margin-top:16px;">
+    ✅ 둘 다 표준어인 복수 표준어 (혼동 주의!)
+  </div>
+  <div class="cards cards-3">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">가엽다</span> = <span class="right">가엾다</span></div>
+      <div class="tip">둘 다 표준어. 자주 함정으로 출제.</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">헷갈리다</span> = <span class="right">헛갈리다</span></div>
+      <div class="tip">둘 다 표준어. 2024 국회직 핵심 문제.</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">자장면</span> = <span class="right">짜장면</span></div>
+      <div class="tip">2011년 이후 복수 표준어.<br>2025 국회직 선택지에 포함.</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">개발새발</span> = <span class="right">괴발개발</span></div>
+      <div class="tip">둘 다 표준어. (지렁이 글씨)</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">눈곱</span> = <span class="right">눈꼽</span> ✗</div>
+      <div class="tip"><strong>눈곱</strong>만 표준어. 눈꼽은 비표준어!</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">귀이개</span> ✓</div>
+      <div class="tip">귀이개 ✓ / 귀후비개 ✓ (복수표준)<br>2019, 2025 국회직 선택지 출제.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ -->
+<!-- ③ 외래어 표기법 -->
+<!-- ════════════════════════════════════ -->
+<div class="section-wrap" id="sec3">
+  <div class="divider"></div>
+  <div class="section-title">
+    <div class="sec-icon" style="background:#f0f4fc;">🌍</div>
+    <div>
+      <div class="sec-num">Section 03</div>
+      <h2>외래어 표기법 <span class="freq freq-3">★★★ 최빈출</span></h2>
+    </div>
+    <span class="sec-count">30항목</span>
+  </div>
+
+  <div class="rule-box">
+    <div class="rule-title">📌 4대 원칙 (2019 군무원 출제 = 이것만 외워도 OK)</div>
+    <div class="rule-body">
+      1. 외래어는 국어의 현용 <span class="g">24자모</span>만으로 적는다<br>
+      2. 1음운은 원칙적으로 <span class="g">1기호</span>로 적는다<br>
+      3. 받침에는 <span class="g">ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ</span> 만을 쓴다<br>
+      4. 파열음 표기에는 <span class="g">된소리를 쓰지 않는다</span> (원칙)
+    </div>
+  </div>
+
+  <div class="cat-header" style="background:var(--red-bg); border-color:var(--red-border); color:var(--red);">
+    ❌ 틀린 외래어 → ✅ 올바른 외래어 (기출 ALL)
+  </div>
+
+  <table class="mini-table">
+    <thead><tr><th>❌ 틀린 표기</th><th>✅ 올바른 표기</th><th>원어</th><th>출제</th></tr></thead>
+    <tbody>
+      <tr><td class="wrong-cell">브릿지</td><td class="right-cell">브리지</td><td>bridge</td><td class="note-cell">2021·2025 국회직</td></tr>
+      <tr><td class="wrong-cell">플랜카드</td><td class="right-cell">플래카드</td><td>placard</td><td class="note-cell">2025 국회직</td></tr>
+      <tr><td class="wrong-cell">튀르키에</td><td class="right-cell">튀르키예</td><td>Türkiye</td><td class="note-cell">2025 국회직</td></tr>
+      <tr><td class="wrong-cell">메타세콰이어</td><td class="right-cell">메타세쿼이아</td><td>Metasequoia</td><td class="note-cell">2025 국회직</td></tr>
+      <tr><td class="wrong-cell">컨셉트</td><td class="right-cell">콘셉트</td><td>concept</td><td class="note-cell">2025 국회직</td></tr>
+      <tr><td class="wrong-cell">해드라이트</td><td class="right-cell">헤드라이트</td><td>headlight</td><td class="note-cell">2021 국회직</td></tr>
+      <tr><td class="wrong-cell">톱 크래스</td><td class="right-cell">톱 클래스</td><td>top class</td><td class="note-cell">2021 국회직</td></tr>
+      <tr><td class="wrong-cell">비젼</td><td class="right-cell">비전</td><td>vision</td><td class="note-cell">2023 국회직</td></tr>
+      <tr><td class="wrong-cell">플래쉬</td><td class="right-cell">플래시</td><td>flash</td><td class="note-cell">2023 국회직</td></tr>
+      <tr><td class="wrong-cell">프리젠테이션</td><td class="right-cell">프레젠테이션</td><td>presentation</td><td class="note-cell">2023 국회직</td></tr>
+      <tr><td class="wrong-cell">레이다</td><td class="right-cell">레이더</td><td>radar</td><td class="note-cell">2022 국회직</td></tr>
+      <tr><td class="wrong-cell">배지</td><td class="right-cell">배지 ✓</td><td>badge</td><td class="note-cell">2022 국회직 (정답)</td></tr>
+      <tr><td class="wrong-cell">버턴</td><td class="right-cell">버튼</td><td>button</td><td class="note-cell">2021 군무원</td></tr>
+      <tr><td class="wrong-cell">컨센트</td><td class="right-cell">콘센트</td><td>concent</td><td class="note-cell">2021 군무원</td></tr>
+      <tr><td class="wrong-cell">스폰지</td><td class="right-cell">스펀지</td><td>sponge</td><td class="note-cell">2021 군무원</td></tr>
+      <tr><td class="wrong-cell">코냑</td><td class="right-cell">코냑 ✓</td><td>cognac</td><td class="note-cell">2023 국회직 (정답)</td></tr>
+      <tr><td class="wrong-cell">도넛</td><td class="right-cell">도넛 ✓</td><td>doughnut</td><td class="note-cell">2023 국회직 (정답)</td></tr>
+      <tr><td class="wrong-cell">워크숍</td><td class="right-cell">워크숍 ✓</td><td>workshop</td><td class="note-cell">2023 국회직 (정답)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cat-header" style="background:var(--blue-bg); border-color:var(--blue-border); color:var(--blue); margin-top:16px;">
+    💡 외래어 표기 핵심 패턴 3가지
+  </div>
+  <div class="cards cards-1">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">①</span><span>어말 -tion → 션이 아니라 [전/션]</span></div>
+      <div class="word" style="font-size:14px;"><span class="wrong">프리젠테이션</span> → <span class="right">프레젠테이션</span></div>
+      <div class="tip">presentation [prezenˈteɪʃn] → <strong>프레</strong>젠테이션. 원음에 충실. vision → <strong>비전</strong> (비젼 ✗)</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">②</span><span>유성·무성 구분 — 된소리 금지</span></div>
+      <div class="word" style="font-size:14px;">bus → <span class="right">버스</span> (뻐스 ✗) · gap → <span class="right">갭</span></div>
+      <div class="tip">파열음 b/d/g → <strong>ㅂ/ㄷ/ㄱ</strong> (된소리 쓰지 않음). gap→<strong>갭</strong> ✓</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">③</span><span>받침 제한 — ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ</span></div>
+      <div class="word" style="font-size:14px;">racket → <span class="right">라켓</span> (라켙 ✗)</div>
+      <div class="tip">외래어 받침은 7개만 허용. <strong>radar → 레이더</strong> (받침 ㄷ → 어말 '더'로 처리)</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ -->
+<!-- ④ 띄어쓰기 -->
+<!-- ════════════════════════════════════ -->
+<div class="section-wrap" id="sec4">
+  <div class="divider"></div>
+  <div class="section-title">
+    <div class="sec-icon" style="background:var(--yellow-bg);">〰️</div>
+    <div>
+      <div class="sec-num">Section 04</div>
+      <h2>띄어쓰기 — 의존명사 · 조사 · 접사 <span class="freq freq-3">★★★ 최빈출</span></h2>
+    </div>
+    <span class="sec-count">35항목</span>
+  </div>
+
+  <div class="cat-header" style="background:var(--yellow-bg); border-color:var(--yellow-border); color:var(--yellow);">
+    📌 의존명사 — 반드시 띄어 쓰는 것 (기출 빈출 TOP)
+  </div>
+
+  <table class="mini-table">
+    <thead><tr><th>의존명사</th><th>올바른 표기</th><th>헷갈리는 조사/어미</th><th>출제</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>지</strong> (경과 시간)</td>
+        <td class="right-cell">떠난 <strong>지</strong> 닷새 (띄어쓰기)</td>
+        <td>'-지' 어미(붙여쓰기): 고향에 간지 ✗</td>
+        <td class="note-cell">2019·2023·2025 매년</td>
+      </tr>
+      <tr>
+        <td><strong>데</strong> (경우/곳)</td>
+        <td class="right-cell">읽는 <strong>데</strong> 삼 일이 걸렸다</td>
+        <td>'-는데' 연결어미: 붙여쓰기</td>
+        <td class="note-cell">2021·2023·2025</td>
+      </tr>
+      <tr>
+        <td><strong>만큼</strong> (분량)</td>
+        <td class="right-cell">할 수 있을 <strong>만큼</strong></td>
+        <td>조사 '만큼': 그것만큼(붙여)</td>
+        <td class="note-cell">2020 군무원</td>
+      </tr>
+      <tr>
+        <td><strong>번만에</strong></td>
+        <td class="right-cell">세 <strong>번</strong>만에 ✗ → 세 번 만에 ✓</td>
+        <td>'만에' = 의존명사 '만' + 조사 '에'</td>
+        <td class="note-cell">2020 군무원</td>
+      </tr>
+      <tr>
+        <td><strong>채</strong> (그 상태 그대로)</td>
+        <td class="right-cell">가린 <strong>채</strong> 뛰어나왔다</td>
+        <td>의존명사 → 항상 띄어쓰기</td>
+        <td class="note-cell">2023 국회직</td>
+      </tr>
+      <tr>
+        <td><strong>뿐</strong></td>
+        <td class="right-cell">그것뿐이다 (조사) / 할 <strong>뿐</strong> 아니라 (의명)</td>
+        <td>체언 뒤: 조사(붙임) / 동사 뒤: 의명(띄임)</td>
+        <td class="note-cell">자주 출제</td>
+      </tr>
+      <tr>
+        <td><strong>듯</strong></td>
+        <td class="right-cell">보아 하니 ~<strong>듯</strong> (의명, 띄어)</td>
+        <td>'-듯이' 어미: 붙여쓰기</td>
+        <td class="note-cell">2019 국회직</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="cat-header" style="background:var(--red-bg); border-color:var(--red-border); color:var(--red); margin-top:16px;">
+    ❌ 자주 틀리는 띄어쓰기 — 기출 선택지 직접 분석
+  </div>
+  <div class="cards">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>틀린 예 → 올바른 예</span></div>
+      <div class="word"><span class="wrong">한번만에</span> → <span class="right">한 번 만에</span></div>
+      <div class="tip">'번'은 의존명사(횟수) → 띄어쓰기<br>'만에'도 '만(의존명사)+에(조사)' → 띄어쓰기<br>但 '한번쯤'(어느 때)은 붙여쓰기 가능</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>틀린 예 → 올바른 예</span></div>
+      <div class="word"><span class="wrong">도미할겸</span> → <span class="right">도미할 겸</span></div>
+      <div class="tip">'겸'은 의존명사 → 앞말과 띄어 씀<br>예: 여행도 할 <strong>겸</strong> 공부도 할 <strong>겸</strong><br><span class="tag tag-warn">2022 군무원 출제</span></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>틀린 예 → 올바른 예</span></div>
+      <div class="word"><span class="wrong">이유없는</span> → <span class="right">이유 없는</span></div>
+      <div class="tip">'없다'는 형용사 → 앞에 오는 체언과 띄어씀<br>'이유없다' ✗ / '이유 없다' ✓<br><span class="tag tag-warn">2020 국회직 출제</span></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>틀린 예 → 올바른 예</span></div>
+      <div class="word"><span class="wrong">올만큼만</span> → <span class="right">갈 만큼만</span></div>
+      <div class="tip">의존명사 '만큼' → 동사·형용사 뒤에서 띄어씀<br>조사 '만큼' → 체언 뒤에 붙여 씀: 나만큼은</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">○</span><span>올바른 띄어쓰기 확인</span></div>
+      <div class="word"><span class="right">수십 년 만에</span></div>
+      <div class="tip">'년 만에' ← '년(수사)+만(의명)+에(조사)'<br>2025 국회직 선택지 ③번 정답: <strong>수십 년 만에</strong></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="wrong-mark">✗</span><span>틀린 예 → 올바른 예</span></div>
+      <div class="word"><span class="wrong">쓸수없을만큼</span> → <span class="right">쓸 수 없을만큼</span></div>
+      <div class="tip">'수'는 의존명사 → 반드시 띄어씀<br>예: 더 이상 <strong>쓸 수</strong> 없을 <strong>만큼</strong><br><span class="tag tag-warn">2021 국회직 오류 포함</span></div>
+    </div>
+  </div>
+
+  <div class="cat-header" style="background:var(--green-bg); border-color:var(--green-border); color:var(--green); margin-top:16px;">
+    ✅ 붙여 쓰는 것 — 조사 · 접사
+  </div>
+  <div class="cards cards-3">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">밖에</span> (부정 보조사)</div>
+      <div class="tip">집<strong>밖에</strong> 아무도 없다 → 붙여쓰기<br>※ '집 밖에'(공간)와 구별: 이때는 띄어씀</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">커녕</span> (보조사)</div>
+      <div class="tip">감사<strong>하기는커녕</strong> 원망 / 내일 일정<strong>은커녕</strong><br>보조사 → 앞말에 붙여쓰기</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">-투성이</span> (접사)</div>
+      <div class="tip">상처<strong>투성이</strong> → 붙여쓰기 (접사)<br>같은 패턴: 흙투성이, 땀투성이</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">-어치</span> (접사)</div>
+      <div class="tip">콩나물 천 원<strong>어치</strong> → 붙여쓰기 (접사)<br><span class="tag tag-warn">2023 국회직 출제</span></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">박씨이다 → 박 씨이다</span></div>
+      <div class="tip">호칭어 '씨'는 제48항에 따라 <strong>띄어씀</strong><br>그의 성은 <strong>박 씨</strong>이다 (2025 국회직 정답)</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="word" style="font-size:14px;"><span class="right">연수차</span> 도미</div>
+      <div class="tip">'차(次)'가 접미사로 쓰일 때 붙여씀<br>연수<strong>차</strong>, 사업<strong>차</strong>, 회의<strong>차</strong> (2023 국회직 정답)</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ -->
+<!-- ⑤ 로마자 표기법 -->
+<!-- ════════════════════════════════════ -->
+<div class="section-wrap" id="sec5">
+  <div class="divider"></div>
+  <div class="section-title">
+    <div class="sec-icon" style="background:#f8f0fc;">🔡</div>
+    <div>
+      <div class="sec-num">Section 05</div>
+      <h2>로마자 표기법 <span class="freq freq-2">★★ 빈출</span></h2>
+    </div>
+    <span class="sec-count">20항목</span>
+  </div>
+
+  <div class="rule-box">
+    <div class="rule-title">📌 핵심 원칙 3가지 (2025 군무원 직접 출제)</div>
+    <div class="rule-body">
+      <span class="b">① ㄱ, ㄷ, ㅂ</span> — 모음 앞: <span class="g">g, d, b</span> / 자음 앞·어말: <span class="g">k, t, p</span><br>
+      <span class="b">② ㄹ</span> — 모음 앞: <span class="g">r</span> / 자음 앞·어말: <span class="g">l</span> / ㄹㄹ: <span class="g">ll</span><br>
+      <span class="b">③ 음운변화</span> — 변화의 결과에 따라 표기
+    </div>
+  </div>
+
+  <div class="cat-header" style="background:var(--red-bg); border-color:var(--red-border); color:var(--red);">
+    ❌ 틀린 로마자 표기 → ✅ 올바른 표기 (기출 ALL)
+  </div>
+  <table class="mini-table">
+    <thead><tr><th>한국어</th><th>❌ 틀린 표기</th><th>✅ 올바른 표기</th><th>이유</th><th>출제</th></tr></thead>
+    <tbody>
+      <tr><td>분황사</td><td class="wrong-cell">Bunwhangsa</td><td class="right-cell">Bunhwangsa</td><td>ㅎ → h</td><td class="note-cell">2019 국회직</td></tr>
+      <tr><td>금강</td><td class="wrong-cell">Keumgang</td><td class="right-cell">Geumgang</td><td>ㄱ(모음앞)→g</td><td class="note-cell">2020 군무원</td></tr>
+      <tr><td>광희문</td><td class="wrong-cell">Gwanghimun</td><td class="right-cell">Gwanghuimun</td><td>희 → hui</td><td class="note-cell">2021 군무원</td></tr>
+      <tr><td>순대</td><td class="wrong-cell">sundai</td><td class="right-cell">sundae</td><td>ㅐ → ae</td><td class="note-cell">2021 군무원</td></tr>
+      <tr><td>청와대</td><td class="wrong-cell">Chungwadae</td><td class="right-cell">Cheongwadae</td><td>eo(청→Cheong)</td><td class="note-cell">2022 군무원</td></tr>
+      <tr><td>한라산</td><td class="wrong-cell">Hanrasan</td><td class="right-cell">Hallasan</td><td>ㄴ+ㄹ→ll</td><td class="note-cell">2022 군무원</td></tr>
+      <tr><td>의정부</td><td class="wrong-cell">Uijeongbu</td><td class="right-cell">Uijeongbu-si</td><td>행정구역 표기</td><td class="note-cell">2023 군무원 (정답)</td></tr>
+      <tr><td>학여울</td><td class="wrong-cell">Hagyeoul</td><td class="right-cell">Hagyeoul ✓</td><td>음운변화 없음</td><td class="note-cell">2024 국회직 (정답)</td></tr>
+      <tr><td>왕십리</td><td class="wrong-cell">Wangsibni</td><td class="right-cell">Wangsimni</td><td>ㅂ→m (비음화)</td><td class="note-cell">2021·2024 국회직</td></tr>
+      <tr><td>백마</td><td class="wrong-cell">Baekma</td><td class="right-cell">Baengma</td><td>ㄱ→ng (비음화)</td><td class="note-cell">2024 국회직</td></tr>
+      <tr><td>강릉</td><td class="wrong-cell">Gangneung</td><td class="right-cell">Gangneung ✓</td><td>ㄹ→n (ㄴ첨가+비음화)</td><td class="note-cell">2025 군무원</td></tr>
+      <tr><td>갑천</td><td class="wrong-cell">Gabcheon</td><td class="right-cell">Gapcheon</td><td>ㅂ(어말)→p</td><td class="note-cell">2025 군무원 (정답)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cards" style="margin-top:12px;">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">✓</span><span>인명 표기 원칙</span></div>
+      <div class="word" style="font-size:14px;"><span class="right">Hong Binna</span></div>
+      <div class="tip">홍빛나 → Hong Binna (성-이름 순, 이름 붙여쓰기)<br>빛: bi + t(어말) → bit → Bit ✗ → <strong>Bit ✗, Bin ✓</strong> (ㅊ→n 음운변화 반영)</div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">✓</span><span>행정구역 표기 원칙</span></div>
+      <div class="word" style="font-size:14px;"><span class="right">Jongno 2(i)-ga</span></div>
+      <div class="tip">종로 2가 → Jongno 2(i)-ga (2023 군무원 정답)<br>숫자+가 표기: 숫자 다음 (i) 삽입 후 -ga</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ -->
+<!-- ⑥ 표준 발음 -->
+<!-- ════════════════════════════════════ -->
+<div class="section-wrap" id="sec6">
+  <div class="divider"></div>
+  <div class="section-title">
+    <div class="sec-icon" style="background:var(--orange-bg);">🔊</div>
+    <div>
+      <div class="sec-num">Section 06</div>
+      <h2>표준 발음 — 겹받침 · 한자어 'ㄹ' <span class="freq freq-2">★★ 빈출</span></h2>
+    </div>
+    <span class="sec-count">20항목</span>
+  </div>
+
+  <div class="cat-header" style="background:var(--orange-bg); border-color:var(--orange-border); color:var(--orange);">
+    🎯 겹받침 발음 — 기출 직출 단어
+  </div>
+  <table class="mini-table">
+    <thead><tr><th>단어</th><th>❌ 오류 발음</th><th>✅ 표준 발음</th><th>규칙</th><th>출제</th></tr></thead>
+    <tbody>
+      <tr><td>맑다</td><td class="wrong-cell">[말다]</td><td class="right-cell">[막따]</td><td>ㄱ 살아남기</td><td class="note-cell">2020·2025 군무원</td></tr>
+      <tr><td>맑고</td><td class="wrong-cell">[막꼬]</td><td class="right-cell">[말꼬]</td><td>자음 앞 ㄹ 살아남기</td><td class="note-cell">2020 군무원</td></tr>
+      <tr><td>밟다</td><td class="wrong-cell">[발다]</td><td class="right-cell">[밥따]</td><td>ㅂ 살아남기</td><td class="note-cell">2020 군무원</td></tr>
+      <tr><td>밟고</td><td class="wrong-cell">[밥꼬]</td><td class="right-cell">[밥꼬] ✓</td><td>밟- 뒤 자음 → ㅂ</td><td class="note-cell">2024 국회직</td></tr>
+      <tr><td>읊고</td><td class="wrong-cell">[을꼬]</td><td class="right-cell">[읍꼬]</td><td>ㄼ → ㅂ살아남기</td><td class="note-cell">2025 군무원</td></tr>
+      <tr><td>핥다</td><td class="wrong-cell">[핟따]</td><td class="right-cell">[할따]</td><td>ㄾ → ㄹ살아남기</td><td class="note-cell">2025 군무원</td></tr>
+      <tr><td>결단력</td><td class="wrong-cell">[결단녁]</td><td class="right-cell">[결딴녁]</td><td>ㄴ+ㄹ→ㄹㄹ(유음화)</td><td class="note-cell">2021·2023 군무원</td></tr>
+      <tr><td>공권력</td><td class="wrong-cell">[공꿘녁]</td><td class="right-cell">[공꿘녁] ✓</td><td>비음화+유음화</td><td class="note-cell">2021 군무원</td></tr>
+      <tr><td>줄넘기</td><td class="wrong-cell">[줄넘기]</td><td class="right-cell">[줄렘끼]</td><td>ㄹ+ㄴ→ㄹㄹ(유음화)</td><td class="note-cell">2023 국회직</td></tr>
+      <tr><td>꽃잎</td><td class="wrong-cell">[꼬십]</td><td class="right-cell">[꼰닙]</td><td>음절끝+ㄴ첨가</td><td class="note-cell">2025 국회직</td></tr>
+    </tbody>
+  </table>
+
+  <div class="rule-box" style="margin-top:12px;">
+    <div class="rule-title">📌 겹받침 발음 규칙 정리</div>
+    <div class="rule-body">
+      <span class="b">ㄳ(읽-)</span>: 자음 앞 → <span class="g">ㄱ</span> / <span class="b">ㄵ</span>: → <span class="g">ㄴ</span> / <span class="b">ㄼ(밟-)</span>: → <span class="g">ㅂ</span> 예외!<br>
+      <span class="b">ㄺ(맑-)</span>: 자음 앞 → <span class="g">ㄱ</span>, <strong>맑고[말꼬]</strong>(ㄱ앞에서 ㄹ살기), 맑다[막따]<br>
+      <span class="b">ㄾ(핥-)</span>: → <span class="g">ㄹ</span> 살아남기 (<strong>핥다[할따]</strong>)<br>
+      <span class="b">ㄿ(읊-)</span>: → <span class="g">ㅂ</span> 살아남기 (<strong>읊고[읍꼬]</strong>)
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ -->
+<!-- ⑦ 사이시옷 -->
+<!-- ════════════════════════════════════ -->
+<div class="section-wrap" id="sec7">
+  <div class="divider"></div>
+  <div class="section-title">
+    <div class="sec-icon" style="background:var(--blue-bg);">🔗</div>
+    <div>
+      <div class="sec-num">Section 07</div>
+      <h2>사이시옷 표기 <span class="freq freq-2">★★ 빈출</span></h2>
+    </div>
+    <span class="sec-count">15항목</span>
+  </div>
+
+  <div class="rule-box">
+    <div class="rule-title">📌 사이시옷 4가지 조건 (모두 충족해야 사이시옷 가능)</div>
+    <div class="rule-body">
+      1. 합성어일 것<br>
+      2. 앞·뒤 중 <span class="g">최소 하나</span>가 순우리말일 것 (순우리말+한자어 or 순우리말+순우리말)<br>
+      3. <span class="g">뒤 음절</span>이 된소리로 발음되거나, ㄴ이 첨가되거나, ㄴㄴ이 첨가될 것<br>
+      4. <strong>한자어+한자어는 6개만 예외</strong>: 곳간 찻간 셋방 숫자 툇간 횟수
+    </div>
+  </div>
+
+  <div class="cat-header" style="background:var(--red-bg); border-color:var(--red-border); color:var(--red);">
+    ❌ 잘못된 사이시옷 → ✅ 올바른 표기 (기출 ALL)
+  </div>
+  <table class="mini-table">
+    <thead><tr><th>잘못된 표기</th><th>올바른 표기</th><th>이유</th><th>출제</th></tr></thead>
+    <tbody>
+      <tr><td class="wrong-cell">햇님</td><td class="right-cell">해님</td><td>해+님 → 뒤 음절 된소리 없음</td><td class="note-cell">2025 군무원</td></tr>
+      <tr><td class="wrong-cell">가윗표</td><td class="right-cell">가위표</td><td>가위+표 → 된소리 없음</td><td class="note-cell">2025 군무원</td></tr>
+      <tr><td class="wrong-cell">윗문장</td><td class="right-cell">윗문장 ✓</td><td>윗-은 접두사. 사이시옷 아님</td><td class="note-cell">2025 군무원</td></tr>
+      <tr><td class="wrong-cell">막냇동생</td><td class="right-cell">막내동생</td><td>막내+동생 → ㄴ첨가 없음</td><td class="note-cell">2024 국회직</td></tr>
+      <tr><td class="wrong-cell">고양잇과</td><td class="right-cell">고양잇과 ✓</td><td>고양이+과 → [고양이꽈] 된소리</td><td class="note-cell">2024 국회직 (정답)</td></tr>
+      <tr><td class="wrong-cell">감잣국</td><td class="right-cell">감잣국 ✓</td><td>감자+국 → [감자꾹] 된소리</td><td class="note-cell">2024 국회직 (정답)</td></tr>
+      <tr><td class="wrong-cell">순댓국</td><td class="right-cell">순댓국 ✓</td><td>순대+국 → [순대꾹] 된소리</td><td class="note-cell">2024 국회직 (정답)</td></tr>
+      <tr><td class="wrong-cell">전셋방</td><td class="right-cell">전셋방 ✓</td><td>한자어 6개 예외: 셋방 포함</td><td class="note-cell">2024 국회직 (정답)</td></tr>
+      <tr><td class="wrong-cell">아랫입술</td><td class="right-cell">아랫입술 ✓</td><td>아래+입술 → ㄴ첨가 [아랜닙쑬]</td><td class="note-cell">2025 군무원 (정답)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cards" style="margin-top:12px;">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">✓</span><span>한자어 예외 6개 — 반드시 암기!</span></div>
+      <div class="word" style="font-size:15px; line-height:1.8;"><span class="right">곳간 찻간 셋방 숫자 툇간 횟수</span></div>
+      <div class="tip">한자어+한자어임에도 사이시옷을 씀<br>이 6개 외 한자어+한자어 합성어는 사이시옷 쓰지 않음<br><span class="tag tag-warn">매년 함정 선택지로 출제</span></div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-q"><span class="right-mark">✓</span><span>자주 출제되는 올바른 사이시옷 단어</span></div>
+      <div class="word" style="font-size:13px; line-height:1.9;"><span class="right">등굣길 최댓값 떡만둣국 바짓가랭이 반짇고리</span></div>
+      <div class="tip">2025 국회직 정답(⑤번): <strong>최댓값, 귀이개, 우렁쉥이</strong><br>최댓값 ✓ / 귀이개 ✓ (사이시옷 없음) / 우렁쉥이 ✓</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════ -->
+<!-- 학습 완료 -->
+<!-- ════════════════════════════════════ -->
+<div class="section-wrap" style="padding-bottom:40px; text-align:center;">
+  <div class="divider"></div>
+  <div style="padding:30px; background:var(--bg2); border:1.5px solid var(--border); border-radius:14px;">
+    <div style="font-size:28px; margin-bottom:10px;">🎯</div>
+    <div style="font-size:16px; font-weight:900; margin-bottom:8px;">학습 진행 상황</div>
+    <div style="font-size:13px; color:var(--text2); margin-bottom:16px;">각 카드를 클릭하면 완료 표시됩니다.<br>모든 카드를 완료하면 어문규정 마스터!</div>
+    <div style="font-size:32px; font-weight:900; font-family:'JetBrains Mono',monospace; color:var(--green);" id="finalPct">0%</div>
+    <div style="font-size:12px; color:var(--text3); margin-top:6px;">완료율</div>
+  </div>
+</div>
+
+<script>
+// Toggle card done state
+function toggleDone(card) {
+  card.classList.toggle('done');
+  updateProgress();
+}
+
+function updateProgress() {
+  const all = document.querySelectorAll('.card');
+  const done = document.querySelectorAll('.card.done');
+  const pct = Math.round(done.length / all.length * 100);
+  
+  document.getElementById('progNum').textContent = done.length;
+  document.getElementById('progTotal').textContent = all.length;
+  document.getElementById('progFill').style.width = pct + '%';
+  document.getElementById('finalPct').textContent = pct + '%';
+  
+  // Save to sessionStorage
+  const states = {};
+  all.forEach((card, i) => { states[i] = card.classList.contains('done'); });
+  try { sessionStorage.setItem('eomun_progress', JSON.stringify(states)); } catch(e) {}
+}
+
+function resetAll() {
+  if (!confirm('모든 학습 진도를 초기화할까요?')) return;
+  document.querySelectorAll('.card.done').forEach(c => c.classList.remove('done'));
+  updateProgress();
+  try { sessionStorage.removeItem('eomun_progress'); } catch(e) {}
+}
+
+// Init
+window.addEventListener('DOMContentLoaded', () => {
+  const all = document.querySelectorAll('.card');
+  document.getElementById('progTotal').textContent = all.length;
+  
+  // Restore progress
+  try {
+    const saved = JSON.parse(sessionStorage.getItem('eomun_progress') || '{}');
+    all.forEach((card, i) => { if (saved[i]) card.classList.add('done'); });
+  } catch(e) {}
+  updateProgress();
+});
+
+// Smooth scroll for nav
+document.querySelectorAll('.nav-btn').forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    const id = btn.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
+</body>
+</html>

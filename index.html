@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>국어 시험 학습 자료</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #f5f3f0;
+      color: #2c2c2c;
+      padding: 2rem 1rem;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #1a1614;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: #7a6f6a;
+      font-weight: 300;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 8px;
+      border: 1px solid #e8e3dd;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+      border-color: #d4ccc2;
+    }
+
+    .card-icon {
+      font-size: 2.5rem;
+      height: 50px;
+      display: flex;
+      align-items: center;
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #1a1614;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #7a6f6a;
+      line-height: 1.5;
+      flex-grow: 1;
+    }
+
+    .card-footer {
+      font-size: 0.85rem;
+      color: #a89f98;
+      margin-top: 0.5rem;
+    }
+
+    .card:hover .card-footer {
+      color: #7a6f6a;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        margin-bottom: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>국어 시험 학습 자료</h1>
+      <p class="subtitle">공무원 시험 대비 핵심 학습 가이드</p>
+    </header>
+
+    <div class="cards">
+      <a href="gunmu_master.html" class="card">
+        <div class="card-icon">📚</div>
+        <h2>군무원 국어 종합</h2>
+        <p>군무원 9급 국어 시험 전반을 다루는 통합 학습 자료입니다.</p>
+        <div class="card-footer">2026년 대비</div>
+      </a>
+
+      <a href="eomun_list.html" class="card">
+        <div class="card-icon">📝</div>
+        <h2>어문규정 핵심 리스트</h2>
+        <p>2019~2025년 기출 문제를 완전 분석한 어문규정 암기 리스트입니다.</p>
+        <div class="card-footer">기출 완전 분석</div>
+      </a>
+
+      <a href="grammar_list.html" class="card">
+        <div class="card-icon">✏️</div>
+        <h2>문법 핵심 리스트</h2>
+        <p>2019~2025년 기출을 기반으로 한 문법 핵심 암기 가이드입니다.</p>
+        <div class="card-footer">기출 완전 분석</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

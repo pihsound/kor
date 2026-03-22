@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>군무원 9급 국어 종합 학습 자료 | 2026 대비</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f4;
+  --bg2:#ffffff;
+  --bg3:#f2ede4;
+  --border:#e4ddd0;
+  --border2:#cec4b4;
+  --text:#1a1410;
+  --text2:#5a4e40;
+  --text3:#a09080;
+  --ink:#1a1410;
+  --red:#9b2020;
+  --red-bg:#fdf3f3;
+  --red-bd:#f0c0c0;
+  --green:#1a6040;
+  --green-bg:#f0faf4;
+  --green-bd:#b0ddc0;
+  --blue:#1a3a7a;
+  --blue-bg:#f0f4fc;
+  --blue-bd:#b0c8f0;
+  --gold:#7a5000;
+  --gold-bg:#fdf8ee;
+  --gold-bd:#e8d080;
+  --teal:#0a5a5a;
+  --teal-bg:#eef8f8;
+  --teal-bd:#a0d4d4;
+  --purple:#4a1a7a;
+  --purple-bg:#f6f0fc;
+  --purple-bd:#c8a0f0;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',sans-serif;font-size:14px;line-height:1.65;max-width:980px;margin:0 auto;padding-bottom:80px}
+
+/* ── HEADER ── */
+header{background:var(--ink);color:#faf8f4;padding:44px 40px 36px;position:relative;overflow:hidden}
+header::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(255,255,255,.015) 40px,rgba(255,255,255,.015) 41px)}
+header::after{content:'국어';position:absolute;right:-10px;bottom:-40px;font-family:'Noto Serif KR',serif;font-size:160px;font-weight:700;color:rgba(255,255,255,.03);pointer-events:none}
+.h-eyebrow{font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:14px}
+h1{font-family:'Noto Serif KR',serif;font-size:clamp(22px,4vw,34px);font-weight:700;line-height:1.25;margin-bottom:12px}
+h1 em{color:#f0c060;font-style:normal}
+.h-sub{font-size:13px;color:rgba(255,255,255,.45);margin-bottom:24px}
+.h-chips{display:flex;flex-wrap:wrap;gap:7px}
+.hc{padding:5px 13px;border-radius:100px;font-size:11px;font-weight:600;background:rgba(255,255,255,.08);color:rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.12)}
+.hc.hot{background:rgba(240,192,96,.15);border-color:rgba(240,192,96,.35);color:#f0c060}
+
+/* ── STICKY NAV ── */
+.sticky-nav{position:sticky;top:0;z-index:100;background:var(--bg2);border-bottom:2px solid var(--border);display:flex;overflow-x:auto;scrollbar-width:none}
+.sticky-nav::-webkit-scrollbar{display:none}
+.tab{padding:13px 18px;font-size:12px;font-weight:700;color:var(--text3);cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .2s;flex-shrink:0}
+.tab:hover{color:var(--text2)}
+.tab.active{color:var(--ink);border-bottom-color:var(--ink)}
+.tab .badge{display:inline-block;background:var(--red);color:#fff;font-size:9px;padding:1px 5px;border-radius:100px;margin-left:4px;vertical-align:middle}
+
+/* ── PANELS ── */
+.panel{display:none;padding:28px 40px 0}
+.panel.active{display:block}
+
+/* ── SECTION ── */
+.sec-hd{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.sec-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.sec-eyebrow{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--text3);margin-bottom:2px}
+h2{font-size:17px;font-weight:900}
+.sec-note{font-size:12px;color:var(--text3);margin-left:auto}
+section{margin-bottom:44px}
+
+/* ── PRIORITY TABLE ── */
+.priority-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:20px}
+.pg-cell{background:var(--bg2);padding:16px 14px;text-align:center}
+.pg-rank{font-size:22px;font-weight:900;font-family:'JetBrains Mono',monospace;margin-bottom:4px}
+.pg-label{font-size:12px;font-weight:700;margin-bottom:6px}
+.pg-pct{font-size:18px;font-weight:900;font-family:'JetBrains Mono',monospace}
+.pg-desc{font-size:10px;color:var(--text3);margin-top:4px;line-height:1.5}
+.pg-bar{height:5px;border-radius:100px;margin-top:8px}
+
+/* ── WEEKLY PLAN ── */
+.week-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+.week-card{background:var(--bg2);border:1.5px solid var(--border);border-radius:12px;padding:16px;position:relative;overflow:hidden}
+.week-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+.w1::before{background:linear-gradient(90deg,#9b2020,transparent)}
+.w2::before{background:linear-gradient(90deg,#7a5000,transparent)}
+.w3::before{background:linear-gradient(90deg,#1a6040,transparent)}
+.w4::before{background:linear-gradient(90deg,#1a3a7a,transparent)}
+.week-num{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--text3);margin-bottom:8px}
+.week-title{font-size:14px;font-weight:900;margin-bottom:10px}
+.week-items{list-style:none}
+.week-items li{font-size:12px;color:var(--text2);padding:4px 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:6px}
+.week-items li:last-child{border-bottom:none}
+.week-items li::before{content:'';width:5px;height:5px;border-radius:50%;flex-shrink:0}
+
+/* ── RULE BOX ── */
+.rule{background:var(--gold-bg);border:1.5px solid var(--gold-bd);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.rule-t{font-size:12px;font-weight:900;color:var(--gold);margin-bottom:8px}
+.rule-b{font-size:13px;line-height:1.85;color:var(--text2)}
+.rule-b strong{color:var(--text)}
+.rule-b .r{color:var(--red);font-weight:700}
+.rule-b .g{color:var(--green);font-weight:700}
+.rule-b .b{color:var(--blue);font-weight:700}
+
+/* ── CARDS ── */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:8px}
+.cards-3{grid-template-columns:1fr 1fr 1fr}
+.cards-1{grid-template-columns:1fr}
+.card{background:var(--bg2);border:1.5px solid var(--border);border-radius:12px;padding:15px 16px;cursor:pointer;transition:all .18s;position:relative;user-select:none}
+.card:hover{border-color:var(--border2);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.card.done{background:var(--green-bg);border-color:var(--green-bd)}
+.card.done::after{content:'✓';position:absolute;top:10px;right:12px;color:var(--green);font-size:14px;font-weight:900}
+.card-label{font-size:11px;font-weight:700;color:var(--text3);margin-bottom:7px;display:flex;align-items:center;gap:6px}
+.cword{font-size:16px;font-weight:900;line-height:1.4;margin-bottom:6px}
+.tip{font-size:12px;color:var(--text2);padding-top:8px;border-top:1px solid var(--border);line-height:1.7;margin-top:6px}
+.tip strong{color:var(--text)}
+.tip .r{color:var(--red);font-weight:700}
+.tip .g{color:var(--green);font-weight:700}
+.tip .b{color:var(--blue);font-weight:700}
+
+/* ── TAGS ── */
+.tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:10px;font-weight:700;margin-right:3px;margin-bottom:2px}
+.ty{background:var(--ink);color:var(--bg)}
+.tr{background:var(--red-bg);border:1px solid var(--red-bd);color:var(--red)}
+.tg{background:var(--green-bg);border:1px solid var(--green-bd);color:var(--green)}
+.tb{background:var(--blue-bg);border:1px solid var(--blue-bd);color:var(--blue)}
+.tgl{background:var(--gold-bg);border:1px solid var(--gold-bd);color:var(--gold)}
+.tp{background:var(--purple-bg);border:1px solid var(--purple-bd);color:var(--purple)}
+
+/* ── TABLE ── */
+.mt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+.mt th{background:var(--bg3);padding:9px 12px;text-align:left;font-weight:700;font-size:11px;color:var(--text2);border-bottom:1px solid var(--border);letter-spacing:.3px}
+.mt td{padding:9px 12px;border-bottom:1px solid rgba(228,221,208,.55);vertical-align:top}
+.mt tr:last-child td{border-bottom:none}
+.mt tr:hover td{background:rgba(0,0,0,.012)}
+.mt .rc{color:var(--red);font-weight:700}
+.mt .gc{color:var(--green);font-weight:700}
+.mt .nc{color:var(--text3);font-size:11px}
+
+/* ── POEM BOX ── */
+.poem-box{background:var(--bg2);border:1.5px solid var(--border);border-radius:12px;padding:20px;margin-bottom:12px}
+.poem-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px}
+.poem-title{font-family:'Noto Serif KR',serif;font-size:15px;font-weight:700}
+.poem-author{font-size:12px;color:var(--text3)}
+.poem-text{font-family:'Noto Serif KR',serif;font-size:13px;line-height:2.2;color:var(--text2);padding:14px 16px;background:var(--bg3);border-radius:8px;margin-bottom:12px;white-space:pre-line}
+.poem-points{display:flex;flex-direction:column;gap:6px}
+.poem-point{font-size:12px;padding:8px 12px;border-radius:7px;display:flex;gap:8px;align-items:flex-start;background:var(--bg3)}
+.pp-icon{font-size:14px;flex-shrink:0;margin-top:1px}
+.pp-text{color:var(--text2);line-height:1.6}
+.pp-text strong{color:var(--text)}
+
+/* ── HANJA CARD ── */
+.hj-card{background:var(--bg2);border:1.5px solid var(--border);border-radius:12px;padding:16px;cursor:pointer;transition:all .18s;user-select:none;position:relative}
+.hj-card:hover{border-color:var(--border2);box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.hj-card.done{background:var(--green-bg);border-color:var(--green-bd)}
+.hj-card.done::after{content:'✓';position:absolute;top:10px;right:12px;color:var(--green);font-size:14px;font-weight:900}
+.hj-hanja{font-family:'Noto Serif KR',serif;font-size:22px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.hj-reading{font-size:13px;font-weight:900;color:var(--red);margin-bottom:6px}
+.hj-meaning{font-size:12px;color:var(--text2);line-height:1.6}
+.hj-ex{font-size:11px;color:var(--text3);margin-top:6px;padding-top:6px;border-top:1px solid var(--border)}
+.hj-ex strong{color:var(--text2)}
+.hanja-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+
+/* ── PROGRESS ── */
+.prog-bar-wrap{background:var(--bg2);border-bottom:1px solid var(--border);padding:12px 40px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.prog-label{font-size:11px;color:var(--text3);font-weight:700;white-space:nowrap}
+.prog-track{flex:1;min-width:100px;height:5px;background:var(--bg3);border-radius:100px;overflow:hidden}
+.prog-fill{height:100%;background:linear-gradient(90deg,#1a6040,#2ecc80);border-radius:100px;transition:width .5s}
+.prog-num{font-size:11px;font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--green);white-space:nowrap}
+.reset-btn{font-size:11px;padding:4px 10px;border-radius:6px;background:var(--bg3);border:1px solid var(--border2);color:var(--text2);cursor:pointer;font-family:inherit}
+.reset-btn:hover{background:var(--border)}
+
+/* ── CHECKLIST ── */
+.checklist{list-style:none}
+.checklist li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border)}
+.checklist li:last-child{border-bottom:none}
+.chk{width:18px;height:18px;border:2px solid var(--border2);border-radius:5px;cursor:pointer;flex-shrink:0;transition:all .15s;display:flex;align-items:center;justify-content:center}
+.chk.checked{background:var(--green);border-color:var(--green)}
+.chk.checked::after{content:'✓';color:#fff;font-size:10px;font-weight:900}
+.chk-text{font-size:13px;color:var(--text2)}
+.chk-text.done-text{text-decoration:line-through;color:var(--text3)}
+
+/* ── DIVIDER ── */
+.divider{height:1px;background:var(--border);margin:24px 0}
+
+/* ── STRATEGY BOX ── */
+.strategy-box{background:var(--ink);color:#faf8f4;border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.sb-title{font-size:13px;font-weight:900;color:#f0c060;margin-bottom:10px}
+.sb-body{font-size:13px;line-height:1.8;color:rgba(255,255,255,.7)}
+.sb-body strong{color:#faf8f4}
+
+/* ── TIME BAR ── */
+.time-bars{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.tb-row{display:flex;align-items:center;gap:12px}
+.tb-label{font-size:12px;font-weight:700;width:80px;flex-shrink:0;color:var(--text2)}
+.tb-track{flex:1;height:22px;background:var(--bg3);border-radius:6px;overflow:hidden;position:relative}
+.tb-fill{height:100%;border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px}
+.tb-pct{font-size:10px;font-weight:900;color:#fff;font-family:'JetBrains Mono',monospace}
+.tb-note{font-size:11px;color:var(--text3);width:100px;flex-shrink:0}
+
+/* ── APPROACH BOX ── */
+.approach{background:var(--bg2);border:1.5px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:12px}
+.ap-step{display:flex;gap:14px;margin-bottom:12px;align-items:flex-start}
+.ap-step:last-child{margin-bottom:0}
+.ap-num{width:26px;height:26px;border-radius:8px;background:var(--ink);color:#faf8f4;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.ap-content{}
+.ap-title{font-size:13px;font-weight:700;margin-bottom:4px}
+.ap-desc{font-size:12px;color:var(--text2);line-height:1.65}
+
+@media(max-width:640px){
+  header,.panel,.prog-bar-wrap{padding-left:20px;padding-right:20px}
+  .priority-grid{grid-template-columns:1fr 1fr}
+  .week-grid{grid-template-columns:1fr 1fr}
+  .cards,.cards-3{grid-template-columns:1fr}
+  .hanja-grid{grid-template-columns:1fr 1fr}
+  h1{font-size:22px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="h-eyebrow">군무원 9급 · 2026 대비 종합 학습 자료</div>
+  <h1>군무원 국어<br><em>핵심 완전 정리</em></h1>
+  <p class="h-sub">기출 7개년 분석 · 문학·한자 강화판 · 육아·직장 병행 맞춤 설계</p>
+  <div class="h-chips">
+    <span class="hc">📊 영역별 우선순위</span>
+    <span class="hc">🗓️ 주차별 플랜</span>
+    <span class="hc hot">📜 문학 핵심 ★강화</span>
+    <span class="hc hot">🀄 한자·성어 50개 ★강화</span>
+    <span class="hc">📚 비문학 전략</span>
+    <span class="hc">✅ 체크리스트</span>
+  </div>
+</header>
+
+<div class="prog-bar-wrap">
+  <span class="prog-label">전체 학습 진도</span>
+  <div class="prog-track"><div class="prog-fill" id="pFill" style="width:0%"></div></div>
+  <span class="prog-num"><span id="pNum">0</span>/<span id="pTotal">0</span></span>
+  <button class="reset-btn" onclick="resetAll()">↺ 초기화</button>
+</div>
+
+<nav class="sticky-nav" id="mainNav">
+  <div class="tab active" onclick="showTab('plan')">① 우선순위·플랜</div>
+  <div class="tab" onclick="showTab('lit')">② 문학 핵심 <span class="badge">★약점</span></div>
+  <div class="tab" onclick="showTab('hanja')">③ 한자·성어 50 <span class="badge">★약점</span></div>
+  <div class="tab" onclick="showTab('reading')">④ 비문학 전략</div>
+  <div class="tab" onclick="showTab('check')">⑤ 학습 체크리스트</div>
+</nav>
+
+
+<!-- ══════ ① 우선순위·플랜 ══════ -->
+<div class="panel active" id="panel-plan">
+
+<section>
+  <div class="sec-hd">
+    <div class="sec-icon" style="background:#fdf8ee">📊</div>
+    <div><div class="sec-eyebrow">Section 01</div><h2>영역별 출제 비중 & 시간 배분</h2></div>
+    <span class="sec-note">2023~2025 기출 평균</span>
+  </div>
+
+  <div class="priority-grid">
+    <div class="pg-cell">
+      <div class="pg-rank" style="color:#9b2020">1위</div>
+      <div class="pg-label">어문규정</div>
+      <div class="pg-pct" style="color:#9b2020">~20%</div>
+      <div class="pg-desc">맞춤법·표준어<br>외래어·띄어쓰기</div>
+      <div class="pg-bar" style="background:#9b2020"></div>
+    </div>
+    <div class="pg-cell">
+      <div class="pg-rank" style="color:#7a5000">2위</div>
+      <div class="pg-label">문법</div>
+      <div class="pg-pct" style="color:#7a5000">~15%</div>
+      <div class="pg-desc">음운·품사<br>문장 성분·높임</div>
+      <div class="pg-bar" style="background:#7a5000"></div>
+    </div>
+    <div class="pg-cell">
+      <div class="pg-rank" style="color:#0a5a5a">3위</div>
+      <div class="pg-label">문학</div>
+      <div class="pg-pct" style="color:#0a5a5a">~17%</div>
+      <div class="pg-desc">현대시·고전시가<br>수필·고전산문</div>
+      <div class="pg-bar" style="background:#0a5a5a"></div>
+    </div>
+    <div class="pg-cell">
+      <div class="pg-rank" style="color:#1a3a7a">4위</div>
+      <div class="pg-label">한자·어휘</div>
+      <div class="pg-pct" style="color:#1a3a7a">~8%</div>
+      <div class="pg-desc">한자성어<br>한자어 어휘</div>
+      <div class="pg-bar" style="background:#1a3a7a"></div>
+    </div>
+    <div class="pg-cell">
+      <div class="pg-rank" style="color:#1a6040">5위</div>
+      <div class="pg-label">비문학</div>
+      <div class="pg-pct" style="color:#1a6040">~12%</div>
+      <div class="pg-desc">독해·추론<br>단락 배열</div>
+      <div class="pg-bar" style="background:#1a6040"></div>
+    </div>
+  </div>
+
+  <div class="time-bars">
+    <div style="font-size:12px;font-weight:700;color:var(--text2);margin-bottom:4px">⏱️ 하루 1시간 기준 권장 시간 배분</div>
+    <div class="tb-row">
+      <span class="tb-label">어문규정</span>
+      <div class="tb-track"><div class="tb-fill" style="width:30%;background:#9b2020"><span class="tb-pct">30%</span></div></div>
+      <span class="tb-note">매일 18분</span>
+    </div>
+    <div class="tb-row">
+      <span class="tb-label">문법</span>
+      <div class="tb-track"><div class="tb-fill" style="width:20%;background:#7a5000"><span class="tb-pct">20%</span></div></div>
+      <span class="tb-note">매일 12분</span>
+    </div>
+    <div class="tb-row">
+      <span class="tb-label">문학 ★</span>
+      <div class="tb-track"><div class="tb-fill" style="width:25%;background:#0a5a5a"><span class="tb-pct">25%</span></div></div>
+      <span class="tb-note">매일 15분</span>
+    </div>
+    <div class="tb-row">
+      <span class="tb-label">한자 ★</span>
+      <div class="tb-track"><div class="tb-fill" style="width:15%;background:#1a3a7a"><span class="tb-pct">15%</span></div></div>
+      <span class="tb-note">매일 9분</span>
+    </div>
+    <div class="tb-row">
+      <span class="tb-label">비문학</span>
+      <div class="tb-track"><div class="tb-fill" style="width:10%;background:#1a6040"><span class="tb-pct">10%</span></div></div>
+      <span class="tb-note">매일 6분</span>
+    </div>
+  </div>
+
+  <div class="strategy-box">
+    <div class="sb-title">💡 핵심 전략 메시지</div>
+    <div class="sb-body">
+      군무원 국어는 <strong>어문규정+문법 35~40%</strong>가 가장 안정적인 영역입니다. 여기서 점수를 지키고, 취약한 <strong>문학(17%)과 한자(8%)</strong>를 끌어올리면 합격권 진입이 가능합니다. 비문학은 기본 독해력만 있으면 풀리는 유형이 많으므로 과도한 투자는 불필요합니다.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-hd">
+    <div class="sec-icon" style="background:#f0f4fc">🗓️</div>
+    <div><div class="sec-eyebrow">Section 02</div><h2>7월 시험까지 주차별 학습 플랜</h2></div>
+  </div>
+
+  <div class="week-grid">
+    <div class="week-card w1">
+      <div class="week-num">Phase 1 · 1~4주</div>
+      <div class="week-title">🔥 기반 완성</div>
+      <ul class="week-items">
+        <li style="--c:#9b2020"><span style="width:5px;height:5px;border-radius:50%;background:#9b2020;flex-shrink:0"></span>어문규정 패턴 집중 암기</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#7a5000;flex-shrink:0"></span>음운 현상 4유형 완성</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#0a5a5a;flex-shrink:0"></span>문학 감상법 기초 학습</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#1a3a7a;flex-shrink:0"></span>한자성어 1~25번 암기</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#888;flex-shrink:0"></span>기출 2023년 1회 풀기</li>
+      </ul>
+    </div>
+    <div class="week-card w2">
+      <div class="week-num">Phase 2 · 5~8주</div>
+      <div class="week-title">📚 영역 확장</div>
+      <ul class="week-items">
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#9b2020;flex-shrink:0"></span>어문규정 오답 반복</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#7a5000;flex-shrink:0"></span>품사·문장성분·높임법</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#0a5a5a;flex-shrink:0"></span>현대시 10작품 감상</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#1a3a7a;flex-shrink:0"></span>한자성어 26~50번 암기</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#888;flex-shrink:0"></span>기출 2022·2024년 풀기</li>
+      </ul>
+    </div>
+    <div class="week-card w3">
+      <div class="week-num">Phase 3 · 9~12주</div>
+      <div class="week-title">🎯 취약 보완</div>
+      <ul class="week-items">
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#0a5a5a;flex-shrink:0"></span>고전시가 5작품 정리</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#1a3a7a;flex-shrink:0"></span>한자어 어휘 100개</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#1a6040;flex-shrink:0"></span>비문학 유형별 풀이</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#888;flex-shrink:0"></span>기출 2019~2021 풀기</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#888;flex-shrink:0"></span>오답 유형 패턴 정리</li>
+      </ul>
+    </div>
+    <div class="week-card w4">
+      <div class="week-num">Phase 4 · 13~16주</div>
+      <div class="week-title">✅ 마무리 완성</div>
+      <ul class="week-items">
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#1a3a7a;flex-shrink:0"></span>한자·성어 전체 복습</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#9b2020;flex-shrink:0"></span>어문규정 오답노트 10분/일</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#0a5a5a;flex-shrink:0"></span>문학 작품 재복습</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#888;flex-shrink:0"></span>2025 기출 시간 재기</li>
+        <li><span style="width:5px;height:5px;border-radius:50%;background:#888;flex-shrink:0"></span>새 내용 금지·복습만</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-t">⏰ 하루 루틴 (1시간 기준)</div>
+    <div class="rule-b">
+      <strong>자투리 시간(출퇴근·육아 틈):</strong> 한자성어 플래시카드 5개 / 어문규정 암기카드<br>
+      <strong>집중 시간 30분:</strong> 문학 작품 1편 감상 or 기출 5문제 풀기<br>
+      <strong>취침 전 10분:</strong> 오늘 틀린 것 오답노트 확인
+    </div>
+  </div>
+</section>
+
+</div><!-- end panel-plan -->
+
+
+<!-- ══════ ② 문학 핵심 ══════ -->
+<div class="panel" id="panel-lit">
+
+<section>
+  <div class="sec-hd">
+    <div class="sec-icon" style="background:#eef8f8">📜</div>
+    <div><div class="sec-eyebrow">Section 03</div><h2>문학 감상 기초 — 먼저 이것만</h2></div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-t">📌 군무원 문학 문제 푸는 법 (기출 패턴 기반)</div>
+    <div class="rule-b">
+      군무원 문학은 <span class="g">작품 자체를 외우는 게 아니라</span> <strong>지문 읽고 선택지 소거</strong>로 풀 수 있습니다.<br>
+      출제 질문 유형은 딱 4가지입니다:<br>
+      ① <strong>표현상 특징</strong> (반복·도치·역설·설의·직유·은유)<br>
+      ② <strong>화자의 정서</strong> (그리움·슬픔·의지·체념·희망)<br>
+      ③ <strong>시어의 의미·기능</strong> (상징·이미지·대비)<br>
+      ④ <strong>형식적 특징</strong> (음수율·음보·장·구·연)
+    </div>
+  </div>
+
+  <div class="cards cards-1">
+    <div class="card" onclick="toggleDone(this)" style="border-color:var(--teal-bd);background:var(--teal-bg)">
+      <div class="card-label">🔑 핵심 공식</div>
+      <div class="cword" style="font-size:14px">선택지에서 <span style="color:var(--red)">과장된 표현</span>이 오답</div>
+      <div class="tip">
+        '~만을 강조한다', '~를 완전히 부정한다', '~의 의지가 <strong>드러나지 않는다</strong>' 등<br>
+        극단적·단정적 표현은 대부분 오답입니다. <strong>지문에서 직접 확인</strong>되지 않는 내용은 답 아님.
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="sec-hd" style="margin-top:0">
+    <div class="sec-icon" style="background:var(--teal-bg)">🎵</div>
+    <div><div class="sec-eyebrow">현대시</div><h2>기출 빈출 현대시 10작품</h2></div>
+  </div>
+
+  <div class="poem-box">
+    <div class="poem-meta">
+      <div><span class="poem-title">자화상</span> <span class="poem-author">— 윤동주</span></div>
+      <div><span class="tag ty">2019 국회직</span><span class="tag tg">현대시</span></div>
+    </div>
+    <div class="poem-text">산모퉁이를 돌아 논가 외딴 우물을 홀로 찾아가선 가만히 들여다봅니다.
+우물 속에는 달이 밝고 구름이 흐르고 하늘이 펼치고 파아란 바람이 불고 가을이 있습니다.
+그리고 한 사나이가 있습니다.
+어쩐지 그 사나이가 미워져 돌아갑니다.
+돌아가다 생각하니 그 사나이가 가엾어집니다. 도로 가 들여다보니 사나이는 그대로 있습니다.
+다시 그 사나이가 미워져 돌아갑니다.
+돌아가다 생각하니 그 사나이가 그리워집니다.</div>
+    <div class="poem-points">
+      <div class="poem-point"><span class="pp-icon">🔵</span><div class="pp-text"><strong>핵심 정서:</strong> 자아 성찰, 내면의 갈등. '사나이' = 우물에 비친 자신</div></div>
+      <div class="poem-point"><span class="pp-icon">✏️</span><div class="pp-text"><strong>표현 기법:</strong> <strong>반복</strong>(미워져 돌아감), <strong>도치</strong> 없음, 산문시 형식</div></div>
+      <div class="poem-point"><span class="pp-icon">🎯</span><div class="pp-text"><strong>출제 포인트:</strong> '우물' = 자기 내면을 들여다보는 매개체. 미움↔그리움의 이중적 감정</div></div>
+      <div class="poem-point"><span class="pp-icon">❌</span><div class="pp-text"><strong>오답 유형:</strong> '사회적 성장을 보여준다' → 오답. 내면 갈등 묘사일 뿐 성장은 없음</div></div>
+    </div>
+  </div>
+
+  <div class="poem-box">
+    <div class="poem-meta">
+      <div><span class="poem-title">눈 (雪)</span> <span class="poem-author">— 김수영</span></div>
+      <div><span class="tag ty">2020 국회직</span><span class="tag tg">현대시</span></div>
+    </div>
+    <div class="poem-text">눈은 살아 있다.
+떨어진 눈은 살아 있다.
+마당 위에 떨어진 눈은 살아 있다.
+기침을 하자.
+젊은 시인이여 기침을 하자.
+눈 위에 대고 기침을 하자.</div>
+    <div class="poem-points">
+      <div class="poem-point"><span class="pp-icon">🔵</span><div class="pp-text"><strong>핵심 정서:</strong> 순수한 삶, 자유에 대한 의지. '눈' = 순수·생명력 상징</div></div>
+      <div class="poem-point"><span class="pp-icon">✏️</span><div class="pp-text"><strong>표현 기법:</strong> <strong>점층적 반복</strong>(눈은/떨어진 눈은/마당 위에), <strong>청유형 어미</strong>(-하자)</div></div>
+      <div class="poem-point"><span class="pp-icon">🎯</span><div class="pp-text"><strong>출제 포인트:</strong> 청유형 어미로 동참 유도. 남성적·단호한 어조. 역설 없음</div></div>
+      <div class="poem-point"><span class="pp-icon">❌</span><div class="pp-text"><strong>오답 유형:</strong> '죽음을 미화한다' → 오답. 역설적 표현이지만 죽음 미화와는 무관</div></div>
+    </div>
+  </div>
+
+  <div class="poem-box">
+    <div class="poem-meta">
+      <div><span class="poem-title">저문 강에 삽을 씻고</span> <span class="poem-author">— 정희성</span></div>
+      <div><span class="tag ty">2022 국회직</span><span class="tag tg">현대시</span></div>
+    </div>
+    <div class="poem-text">흐르는 것이 물뿐이랴
+우리가 저와 같아서
+강변에 나가 삽을 씻으며
+거기 슬픔도 퍼다 버린다
+일이 끝나 저물어
+스스로 깊어 가는 강을 보며
+쭈그려 앉아 담배나 피우고
+나는 돌아갈 뿐이다</div>
+    <div class="poem-points">
+      <div class="poem-point"><span class="pp-icon">🔵</span><div class="pp-text"><strong>핵심 정서:</strong> 노동자의 고단함, 삶의 무게. '강' = 삶·시간의 흐름 상징</div></div>
+      <div class="poem-point"><span class="pp-icon">✏️</span><div class="pp-text"><strong>표현 기법:</strong> <strong>설의법</strong>(흐르는 것이 물뿐이랴), 비유(강=삶)</div></div>
+      <div class="poem-point"><span class="pp-icon">🎯</span><div class="pp-text"><strong>출제 포인트:</strong> '스스로 깊어가는 강' = 사람들의 고통과 슬픔이 깊어지는 상황</div></div>
+      <div class="poem-point"><span class="pp-icon">❌</span><div class="pp-text"><strong>오답 유형:</strong> '자정 작용에 대한 기대감', '극복 의지' → 오답. 체념·감수의 정서</div></div>
+    </div>
+  </div>
+
+  <div class="poem-box">
+    <div class="poem-meta">
+      <div><span class="poem-title">성탄제</span> <span class="poem-author">— 김종길</span></div>
+      <div><span class="tag ty">2021 국회직</span><span class="tag tg">현대시</span></div>
+    </div>
+    <div class="poem-text">서러운 서른 살 나의 이마에
+불현듯 아버지의 서느런 옷자락을 느끼는 것은,
+눈 속에 따 오신 산수유 붉은 알알이
+아직도 내 혈액 속에 녹아 흐르는 까닭일까.</div>
+    <div class="poem-points">
+      <div class="poem-point"><span class="pp-icon">🔵</span><div class="pp-text"><strong>핵심 정서:</strong> 아버지에 대한 그리움, 사랑의 기억. '산수유' = 아버지의 사랑 상징</div></div>
+      <div class="poem-point"><span class="pp-icon">✏️</span><div class="pp-text"><strong>표현 기법:</strong> <strong>촉각적 이미지</strong>(서느런 옷자락), 색채 이미지(붉은)</div></div>
+      <div class="poem-point"><span class="pp-icon">🎯</span><div class="pp-text"><strong>출제 포인트:</strong> 촉각으로 그리움 형상화. '색채 대비를 통한 비극적 정조'는 오답</div></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="sec-hd" style="margin-top:0">
+    <div class="sec-icon" style="background:var(--gold-bg)">🏯</div>
+    <div><div class="sec-eyebrow">고전시가 · 수필</div><h2>군무원 기출 고전 작품 정리</h2></div>
+  </div>
+
+  <div class="poem-box">
+    <div class="poem-meta">
+      <div><span class="poem-title">가시리</span> <span class="poem-author">— 작자 미상 (고려가요)</span></div>
+      <div><span class="tag ty">2020·2023 국회직</span><span class="tag tgl">고전시가</span></div>
+    </div>
+    <div class="poem-text">가시리 가시리잇고 나난
+버리고 가시리잇고 나난
+위 증즐가 太平盛代
+잡사와 두어리마나는
+선하면 아니 올셰라
+위 증즐가 太平盛代
+설온 님 보내옵나니 나난
+가시는 듯 돌아오소서</div>
+    <div class="poem-points">
+      <div class="poem-point"><span class="pp-icon">🔵</span><div class="pp-text"><strong>핵심 정서:</strong> 이별의 슬픔, 임을 떠나보내는 여인의 마음</div></div>
+      <div class="poem-point"><span class="pp-icon">✏️</span><div class="pp-text"><strong>형식:</strong> 고려가요. '위 증즐가 太平盛代' = <strong>여음구</strong> (노래 부르는 사람들 통일 기능)</div></div>
+      <div class="poem-point"><span class="pp-icon">🎯</span><div class="pp-text"><strong>출제 포인트:</strong> 기-승-전-결이 아닌 <strong>기-승-결</strong> 3연 구성. '선하면 아니 올셰라' = 잡으면 안 올까봐 걱정</div></div>
+      <div class="poem-point"><span class="pp-icon">❌</span><div class="pp-text"><strong>오답 유형:</strong> '기-승-전-결의 짜임새' → 오답. 3연 구성</div></div>
+    </div>
+  </div>
+
+  <div class="poem-box">
+    <div class="poem-meta">
+      <div><span class="poem-title">상춘곡</span> <span class="poem-author">— 정극인 (가사)</span></div>
+      <div><span class="tag ty">2021 군무원</span><span class="tag tgl">고전시가</span></div>
+    </div>
+    <div class="poem-text">紅塵에 뭇친 분네 이 내 生涯 엇더뇨
+녯사 風流를 미칠가 못 미칠가
+天地間 男子 몸이 날만 한 이 하건마는
+山林에 뭇쳐 이셔 至樂을 모를 것가</div>
+    <div class="poem-points">
+      <div class="poem-point"><span class="pp-icon">🔵</span><div class="pp-text"><strong>핵심 정서:</strong> 강호가도(자연에서의 삶 예찬), 봄의 아름다움</div></div>
+      <div class="poem-point"><span class="pp-icon">✏️</span><div class="pp-text"><strong>형식:</strong> 가사(歌辭). 서사-본사-결사 구성. <strong>여음 삽입</strong>으로 흥을 돋움</div></div>
+      <div class="poem-point"><span class="pp-icon">🎯</span><div class="pp-text"><strong>출제 포인트:</strong> 서사-본사-결사 3단 구성. '홍진에 묻힌 분'과 묻고 답하는 형식 아님 → 독백체</div></div>
+    </div>
+  </div>
+
+  <div class="cards" style="margin-top:16px">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-label"><span class="tag tgl">고전시가 필수 용어</span></div>
+      <div class="cword" style="font-size:14px">향가·고려가요·시조·가사 구분</div>
+      <div class="tip">
+        <strong>향가</strong>: 신라시대, 향찰 표기, 4구체~10구체<br>
+        <strong>고려가요</strong>: 고려시대, 여음구(후렴), 분연체<br>
+        <strong>시조</strong>: 고려말~조선, 3장 6구 4음보<br>
+        <strong>가사</strong>: 조선시대, 3·4조 또는 4·4조, 서사-본사-결사
+      </div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-label"><span class="tag tgl">시조 형식</span></div>
+      <div class="cword" style="font-size:14px">3장 6구 4음보 45자 내외</div>
+      <div class="tip">
+        <strong>초장</strong>: 3·4·3(4)·4 음절<br>
+        <strong>중장</strong>: 3·4·3(4)·4 음절<br>
+        <strong>종장</strong>: 3·5·4·3 음절 (첫 음절 반드시 3)<br>
+        ※ 종장 첫 음절이 3음절인 것이 핵심 특징
+      </div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-label"><span class="tag tg">문학 감상 5단계</span></div>
+      <div class="cword" style="font-size:14px">화자 → 정서 → 기법 → 시어 → 주제</div>
+      <div class="tip">
+        ① <strong>화자</strong>가 누구인지 (1인칭/3인칭, 관찰자/참여자)<br>
+        ② 화자의 <strong>정서</strong>가 무엇인지<br>
+        ③ 어떤 <strong>기법</strong>이 쓰였는지<br>
+        ④ 핵심 <strong>시어</strong>의 의미<br>
+        ⑤ 전체 <strong>주제</strong> 파악
+      </div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-label"><span class="tag tr">자주 나오는 오답 패턴</span></div>
+      <div class="cword" style="font-size:14px">이런 선택지는 거의 오답</div>
+      <div class="tip">
+        ❌ '~를 <strong>완전히</strong> 부정한다'<br>
+        ❌ '~에 대한 <strong>분노</strong>가 드러난다' (지문에 분노 없으면)<br>
+        ❌ '시적 화자가 <strong>현실을 극복</strong>하려는 의지' (체념형 시)<br>
+        ❌ '기-승-전-결' (고려가요·시조는 다른 구성)<br>
+        ✅ 지문에 직접 근거 있는 것만 정답
+      </div>
+    </div>
+  </div>
+
+</section>
+</div><!-- end panel-lit -->
+
+
+<!-- ══════ ③ 한자·성어 50 ══════ -->
+<div class="panel" id="panel-hanja">
+
+<section>
+  <div class="sec-hd">
+    <div class="sec-icon" style="background:var(--blue-bg)">🀄</div>
+    <div><div class="sec-eyebrow">Section 04</div><h2>한자성어 핵심 50개 — 기출 + 빈출</h2></div>
+    <span class="sec-note">클릭하면 완료 표시</span>
+  </div>
+
+  <div class="rule">
+    <div class="rule-t">📌 군무원 한자 출제 방식 (이것만 알면 됩니다)</div>
+    <div class="rule-b">
+      ① <strong>문맥에 맞는 성어 고르기</strong> — 지문 읽고 빈칸에 알맞은 성어 선택<br>
+      ② <strong>성어 뜻 연결하기</strong> — 보기의 성어와 뜻을 올바르게 연결<br>
+      ③ <strong>성어 활용 적절성</strong> — 밑줄 친 성어가 문맥에 맞는지 판단<br>
+      → 뜻과 예문을 <span class="g">함께</span> 외워야 합니다
+    </div>
+  </div>
+
+  <div style="font-size:12px;font-weight:700;color:var(--text2);margin-bottom:10px">📌 1~25번 — 가장 자주 나오는 성어</div>
+  <div class="hanja-grid">
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">面從腹背</div>
+      <div class="hj-reading">면종복배</div>
+      <div class="hj-meaning">겉으로는 복종하는 척하고 속으로는 배반함</div>
+      <div class="hj-ex"><strong>출제:</strong> 2025 국회직 직접 출제</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">巧言令色</div>
+      <div class="hj-reading">교언영색</div>
+      <div class="hj-meaning">교묘한 말과 아첨하는 표정. 겉치레만 하고 진심이 없음</div>
+      <div class="hj-ex"><strong>출제:</strong> 2025 국회직 직접 출제</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">含哺鼓腹</div>
+      <div class="hj-reading">함포고복</div>
+      <div class="hj-meaning">배불리 먹고 배를 두드림. 태평성대에 백성이 먹고 사는 걱정 없음</div>
+      <div class="hj-ex"><strong>출제:</strong> 2025 국회직 선택지</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">無骨好人</div>
+      <div class="hj-reading">무골호인</div>
+      <div class="hj-meaning">줏대 없이 남의 비위만 맞추는 사람</div>
+      <div class="hj-ex"><strong>출제:</strong> 2025 국회직 선택지</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">上山求魚</div>
+      <div class="hj-reading">상산구어</div>
+      <div class="hj-meaning">산에서 물고기를 구함. 도저히 불가능한 일</div>
+      <div class="hj-ex">= 緣木求魚(연목구어)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">見利思義</div>
+      <div class="hj-reading">견리사의</div>
+      <div class="hj-meaning">이익 앞에서 의로움을 생각함</div>
+      <div class="hj-ex"><strong>출제:</strong> 2020 군무원</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">修己安人</div>
+      <div class="hj-reading">수기안인</div>
+      <div class="hj-meaning">자기를 수양하고 남을 편안하게 함</div>
+      <div class="hj-ex"><strong>출제:</strong> 2020 군무원</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">梁上君子</div>
+      <div class="hj-reading">양상군자</div>
+      <div class="hj-meaning">대들보 위의 군자. 도둑을 점잖게 이르는 말</div>
+      <div class="hj-ex"><strong>출제:</strong> 2020 군무원 오답</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">股肱之臣</div>
+      <div class="hj-reading">고굉지신</div>
+      <div class="hj-meaning">다리와 팔같이 임금에게 꼭 필요한 신하</div>
+      <div class="hj-ex"><strong>출제:</strong> 2022 국회직</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">狐假虎威</div>
+      <div class="hj-reading">호가호위</div>
+      <div class="hj-meaning">여우가 호랑이 위세를 빌림. 남의 권세를 빌려 허세 부림</div>
+      <div class="hj-ex"><strong>출제:</strong> 2022 국회직</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">肝膽相照</div>
+      <div class="hj-reading">간담상조</div>
+      <div class="hj-meaning">간과 쓸개를 서로 내보임. 속마음을 털어놓고 친하게 사귐</div>
+      <div class="hj-ex"><strong>출제:</strong> 2022 국회직</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">牽强附會</div>
+      <div class="hj-reading">견강부회</div>
+      <div class="hj-meaning">억지로 갖다 붙임. 이치에 안 맞는 것을 억지로 끌어다 맞춤</div>
+      <div class="hj-ex">주의: '세상과 타협' ✗ (그건 附和雷同)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">要領不得</div>
+      <div class="hj-reading">요령부득</div>
+      <div class="hj-meaning">말이나 글의 목적·의미가 분명치 않음</div>
+      <div class="hj-ex"><strong>출제:</strong> 2022 국회직</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">苛斂誅求</div>
+      <div class="hj-reading">가렴주구</div>
+      <div class="hj-meaning">세금을 가혹하게 거두고 무리하게 빼앗음</div>
+      <div class="hj-ex"><strong>출제:</strong> 2019 국회직</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">緣木求魚</div>
+      <div class="hj-reading">연목구어</div>
+      <div class="hj-meaning">나무에 올라 물고기를 구함. 불가능한 일을 바람</div>
+      <div class="hj-ex">= 上山求魚. 방법이 잘못됨</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">竹馬故友</div>
+      <div class="hj-reading">죽마고우</div>
+      <div class="hj-meaning">어릴 때부터 같이 놀며 자란 친한 친구</div>
+      <div class="hj-ex">죽마(대나무 말)를 타고 놀던 사이</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">類類相從</div>
+      <div class="hj-reading">유유상종</div>
+      <div class="hj-meaning">같은 무리끼리 서로 사귐</div>
+      <div class="hj-ex"><strong>출제:</strong> 2019 국회직</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">泥田鬪狗</div>
+      <div class="hj-reading">이전투구</div>
+      <div class="hj-meaning">진흙밭에서 싸우는 개. 보기 흉한 싸움</div>
+      <div class="hj-ex"><strong>출제:</strong> 2019 국회직</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">戰戰兢兢</div>
+      <div class="hj-reading">전전긍긍</div>
+      <div class="hj-meaning">몹시 두려워 벌벌 떪</div>
+      <div class="hj-ex">전전(두려워 떪)+긍긍(조심하고 삼가)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">刮目相對</div>
+      <div class="hj-reading">괄목상대</div>
+      <div class="hj-meaning">눈을 비비고 새롭게 봄. 눈에 띄게 발전한 상대를 다시 봄</div>
+      <div class="hj-ex"><strong>출제:</strong> 2023 군무원</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">先見之明</div>
+      <div class="hj-reading">선견지명</div>
+      <div class="hj-meaning">앞일을 미리 내다보는 밝은 슬기</div>
+      <div class="hj-ex"><strong>출제:</strong> 2023 군무원</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">無所不爲</div>
+      <div class="hj-reading">무소불위</div>
+      <div class="hj-meaning">하지 못하는 일이 없음. 무한한 능력</div>
+      <div class="hj-ex"><strong>출제:</strong> 2023 군무원</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">變化無雙</div>
+      <div class="hj-reading">변화무쌍</div>
+      <div class="hj-meaning">변화가 매우 많고 심함</div>
+      <div class="hj-ex"><strong>출제:</strong> 2023 군무원</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">附和雷同</div>
+      <div class="hj-reading">부화뇌동</div>
+      <div class="hj-meaning">줏대 없이 남의 의견에 따름</div>
+      <div class="hj-ex">세상과 타협하고 권력에 굴복 = 이것</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">白首北面</div>
+      <div class="hj-reading">백수북면</div>
+      <div class="hj-meaning">흰머리가 되어서도 스승 앞에 북쪽(아랫자리)에 앉음. 나이 들어서도 배움을 계속함</div>
+      <div class="hj-ex"><strong>출제:</strong> 2025 국회직 선택지</div>
+    </div>
+  </div>
+
+  <div style="font-size:12px;font-weight:700;color:var(--text2);margin:16px 0 10px">📌 26~50번 — 빈출 추가 성어</div>
+  <div class="hanja-grid">
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">一石二鳥</div>
+      <div class="hj-reading">일석이조</div>
+      <div class="hj-meaning">돌 하나로 새 두 마리. 한 가지로 두 가지 이익</div>
+      <div class="hj-ex">= 一擧兩得(일거양득)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">以心傳心</div>
+      <div class="hj-reading">이심전심</div>
+      <div class="hj-meaning">마음에서 마음으로 전함. 말 없이 서로 뜻이 통함</div>
+      <div class="hj-ex">유사: 默契(묵계)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">臥薪嘗膽</div>
+      <div class="hj-reading">와신상담</div>
+      <div class="hj-meaning">섶에 눕고 쓸개를 핥음. 복수를 위해 고난을 참고 견딤</div>
+      <div class="hj-ex">오나라 부차 vs 월나라 구천</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">吳越同舟</div>
+      <div class="hj-reading">오월동주</div>
+      <div class="hj-meaning">적대 관계인 오·월나라가 같은 배에 탐. 사이 나쁜 사람이 같은 처지</div>
+      <div class="hj-ex">공동의 위기 상황에서 협력</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">塞翁之馬</div>
+      <div class="hj-reading">새옹지마</div>
+      <div class="hj-meaning">변방 노인의 말. 좋고 나쁜 것은 알 수 없음. 전화위복</div>
+      <div class="hj-ex">인생의 길흉화복이 변함을 비유</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">矛盾</div>
+      <div class="hj-reading">모순</div>
+      <div class="hj-meaning">창과 방패. 앞뒤가 맞지 않는 말이나 행동</div>
+      <div class="hj-ex">어떤 창도 막는 방패 vs 어떤 방패도 뚫는 창</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">螳螂拒轍</div>
+      <div class="hj-reading">당랑거철</div>
+      <div class="hj-meaning">사마귀가 수레를 막음. 제 분수 모르고 강한 것에 덤빔</div>
+      <div class="hj-ex">= 以卵擊石(계란으로 바위치기)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">指鹿爲馬</div>
+      <div class="hj-reading">지록위마</div>
+      <div class="hj-meaning">사슴을 가리켜 말이라 함. 윗사람을 농락하며 권세를 부림</div>
+      <div class="hj-ex">진나라 조고가 이세황제를 속임</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">漁父之利</div>
+      <div class="hj-reading">어부지리</div>
+      <div class="hj-meaning">도요새와 조개가 싸우는 사이 어부가 이득을 취함</div>
+      <div class="hj-ex">= 鷸蚌相爭(율방상쟁)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">朝三暮四</div>
+      <div class="hj-reading">조삼모사</div>
+      <div class="hj-meaning">아침에 3개 저녁에 4개. 눈앞의 것에만 속는 어리석음, 또는 간사한 속임수</div>
+      <div class="hj-ex">원숭이에게 도토리 분배 이야기</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">雪上加霜</div>
+      <div class="hj-reading">설상가상</div>
+      <div class="hj-meaning">눈 위에 서리 더함. 어려운 일이 겹침</div>
+      <div class="hj-ex">= 엎친데 덮친 격</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">七顚八起</div>
+      <div class="hj-reading">칠전팔기</div>
+      <div class="hj-meaning">일곱 번 넘어지고 여덟 번 일어남. 실패해도 굴하지 않음</div>
+      <div class="hj-ex">인내·불굴의 정신</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">過猶不及</div>
+      <div class="hj-reading">과유불급</div>
+      <div class="hj-meaning">지나침은 미치지 못함과 같음. 중용의 중요성</div>
+      <div class="hj-ex">공자의 말. 中庸(중용)과 연결</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">換骨奪胎</div>
+      <div class="hj-reading">환골탈태</div>
+      <div class="hj-meaning">뼈대를 바꾸고 태를 빼앗음. 완전히 새롭게 변함</div>
+      <div class="hj-ex">외모나 실력이 놀랍도록 좋아짐</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">刎頸之交</div>
+      <div class="hj-reading">문경지교</div>
+      <div class="hj-meaning">목을 내놓을 수 있는 사이. 생사를 같이할 수 있는 깊은 우정</div>
+      <div class="hj-ex">중국 인상여와 염파의 우정</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">管鮑之交</div>
+      <div class="hj-reading">관포지교</div>
+      <div class="hj-meaning">관중과 포숙의 사귐. 변함없이 깊고 두터운 우정</div>
+      <div class="hj-ex">= 刎頸之交와 비슷한 의미</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">勞謙君子</div>
+      <div class="hj-reading">노겸군자</div>
+      <div class="hj-meaning">수고로우면서도 겸손한 군자</div>
+      <div class="hj-ex"><strong>출제:</strong> 2020 군무원</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">大器晚成</div>
+      <div class="hj-reading">대기만성</div>
+      <div class="hj-meaning">큰 그릇은 늦게 이루어짐. 큰 인물은 늦게 성공함</div>
+      <div class="hj-ex">서두르지 않아도 되는 상황에 사용</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">同病相憐</div>
+      <div class="hj-reading">동병상련</div>
+      <div class="hj-meaning">같은 병자끼리 서로 가엾이 여김. 어려운 처지끼리 동정</div>
+      <div class="hj-ex">비슷한 처지의 사람끼리 공감</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">龍頭蛇尾</div>
+      <div class="hj-reading">용두사미</div>
+      <div class="hj-meaning">용의 머리에 뱀의 꼬리. 시작은 좋지만 끝이 흐지부지함</div>
+      <div class="hj-ex">용두사미로 끝났다 → 마무리가 안 됨</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">博學多識</div>
+      <div class="hj-reading">박학다식</div>
+      <div class="hj-meaning">널리 배우고 많이 앎</div>
+      <div class="hj-ex">= 博覽强記(박람강기)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">夏爐冬扇</div>
+      <div class="hj-reading">하로동선</div>
+      <div class="hj-meaning">여름의 화로와 겨울의 부채. 쓸모없는 것</div>
+      <div class="hj-ex">때에 맞지 않아 소용없는 물건이나 사람</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">錦上添花</div>
+      <div class="hj-reading">금상첨화</div>
+      <div class="hj-meaning">비단 위에 꽃을 더함. 좋은 것 위에 더 좋은 것이 더해짐</div>
+      <div class="hj-ex">반대: 雪上加霜(설상가상)</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">口蜜腹劍</div>
+      <div class="hj-reading">구밀복검</div>
+      <div class="hj-meaning">입에는 꿀, 배에는 칼. 겉으로는 친한 척하고 속으로는 해치려 함</div>
+      <div class="hj-ex">= 面從腹背와 비슷. 겉과 속이 다름</div>
+    </div>
+    <div class="hj-card" onclick="toggleDone(this)">
+      <div class="hj-hanja">傍若無人</div>
+      <div class="hj-reading">방약무인</div>
+      <div class="hj-meaning">곁에 아무도 없는 것처럼 행동함. 거리낌 없이 제멋대로 행동함</div>
+      <div class="hj-ex">무례하고 안하무인인 행동</div>
+    </div>
+  </div>
+</section>
+</div><!-- end panel-hanja -->
+
+
+<!-- ══════ ④ 비문학 전략 ══════ -->
+<div class="panel" id="panel-reading">
+
+<section>
+  <div class="sec-hd">
+    <div class="sec-icon" style="background:var(--green-bg)">📚</div>
+    <div><div class="sec-eyebrow">Section 05</div><h2>비문학 독해 — 군무원 맞춤 접근법</h2></div>
+  </div>
+
+  <div class="strategy-box">
+    <div class="sb-title">군무원 비문학의 특징</div>
+    <div class="sb-body">
+      국회직처럼 긴 지문 세트가 아닙니다. <strong>300~500자 내외의 중간 길이 지문</strong>에서 내용 일치, 중심 내용, 단락 순서 등을 묻습니다. 빠른 속도보다 <strong>정확한 이해</strong>가 더 중요합니다.
+    </div>
+  </div>
+
+  <div class="approach">
+    <div style="font-size:13px;font-weight:700;margin-bottom:14px">📋 군무원 비문학 5단계 풀이법</div>
+    <div class="ap-step">
+      <div class="ap-num">1</div>
+      <div class="ap-content">
+        <div class="ap-title">선택지 먼저 훑기 (30초)</div>
+        <div class="ap-desc">지문 읽기 전에 선택지를 빠르게 보고 '무엇을 묻는지' 파악합니다. 내용 일치 문제인지, 주제 문제인지 먼저 확인합니다.</div>
+      </div>
+    </div>
+    <div class="ap-step">
+      <div class="ap-num">2</div>
+      <div class="ap-content">
+        <div class="ap-title">첫 문장 + 끝 문장 집중 읽기</div>
+        <div class="ap-desc">첫 문장에 주제문, 끝 문장에 결론이 오는 경우가 많습니다. 이 두 문장만 읽어도 지문의 핵심이 보입니다.</div>
+      </div>
+    </div>
+    <div class="ap-step">
+      <div class="ap-num">3</div>
+      <div class="ap-content">
+        <div class="ap-title">선택지와 지문 대조 — 극단적 표현 제거</div>
+        <div class="ap-desc">'반드시', '절대', '항상', '완전히' 같은 극단적 표현이 들어간 선택지는 오답일 가능성이 높습니다. 지문에서 직접 확인되지 않는 내용도 오답입니다.</div>
+      </div>
+    </div>
+    <div class="ap-step">
+      <div class="ap-num">4</div>
+      <div class="ap-content">
+        <div class="ap-title">단락 순서 문제 — 접속어 체크</div>
+        <div class="ap-desc">'그러나·그런데' 앞에는 반대 내용, '따라서·그러므로' 앞에는 원인이 옵니다. '예를 들어·이를테면' 앞에는 일반론이 옵니다.</div>
+      </div>
+    </div>
+    <div class="ap-step">
+      <div class="ap-num">5</div>
+      <div class="ap-content">
+        <div class="ap-title">빈칸 문제 — 앞뒤 문맥 2문장 확인</div>
+        <div class="ap-desc">빈칸 바로 앞 문장과 바로 뒤 문장만 정확히 읽으면 대부분 답이 나옵니다. 전체를 다 읽지 않아도 됩니다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cards" style="margin-top:16px">
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-label">접속어 유형 암기</div>
+      <div class="cword" style="font-size:14px">역접 / 인과 / 예시 / 부연</div>
+      <div class="tip">
+        <strong>역접:</strong> 그러나·그런데·하지만·반면<br>
+        <strong>인과:</strong> 따라서·그러므로·결국·왜냐하면<br>
+        <strong>예시:</strong> 예를 들어·이를테면·가령<br>
+        <strong>부연:</strong> 즉·다시 말해·말하자면
+      </div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-label">설명 방식 유형</div>
+      <div class="cword" style="font-size:14px">정의 / 예시 / 비교 / 분류 / 인과</div>
+      <div class="tip">
+        <strong>정의:</strong> "A란 ~이다"<br>
+        <strong>예시:</strong> "예를 들어" → 구체적 사례 제시<br>
+        <strong>비교·대조:</strong> 두 대상의 공통점·차이점<br>
+        <strong>분류:</strong> 종류별로 나눔<br>
+        <span class="tag ty">2025 군무원 직접 출제</span>
+      </div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-label">글쓴이 태도 파악</div>
+      <div class="cword" style="font-size:14px">비판적 / 논리적 / 동정적 / 회고적</div>
+      <div class="tip">
+        지문에서 <strong>'문제점을 지적'</strong>하면 비판적<br>
+        <strong>'근거를 들어 주장'</strong>하면 논리적<br>
+        <strong>'안타까움·우려'</strong>가 있으면 동정적<br>
+        <strong>'과거 경험을 떠올림'</strong>이면 회고적<br>
+        <span class="tag ty">2023 군무원 출제</span>
+      </div>
+    </div>
+    <div class="card" onclick="toggleDone(this)">
+      <div class="card-label">쟁점 제기 vs 논리적 설득</div>
+      <div class="cword" style="font-size:14px">저자의 의도 파악</div>
+      <div class="tip">
+        <strong>쟁점 제기:</strong> '~인가, 아니면 ~인가?' 형식으로 질문만 던짐<br>
+        <strong>논리적 설득:</strong> 근거를 들어 특정 주장으로 이끎<br>
+        <strong>배경 설명:</strong> 개념이나 맥락만 소개<br>
+        <span class="tag ty">2023 군무원 출제</span>
+      </div>
+    </div>
+  </div>
+</section>
+</div><!-- end panel-reading -->
+
+
+<!-- ══════ ⑤ 체크리스트 ══════ -->
+<div class="panel" id="panel-check">
+
+<section>
+  <div class="sec-hd">
+    <div class="sec-icon" style="background:var(--green-bg)">✅</div>
+    <div><div class="sec-eyebrow">Section 06</div><h2>영역별 학습 체크리스트</h2></div>
+  </div>
+
+  <div style="font-size:13px;font-weight:700;color:var(--red);margin-bottom:12px">📝 어문규정 (반드시 완료)</div>
+  <ul class="checklist" id="cl1">
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">맞춤법 핵심 패턴 30개 암기 (담가/담궈, 늘이다/늘리다 등)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">표준어·비표준어 대조표 완료 (아지랑이·깡충깡충 등 22개)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">외래어 표기 오류 패턴 18개 암기 (브리지·콘센트·스펀지 등)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">사이시옷 조건 4가지 + 한자어 예외 6개 (곳간·찻간·셋방·숫자·툇간·횟수)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">띄어쓰기 의존명사 TOP 7 (지·데·만큼·채·뿐·듯·번)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">로마자 표기 오류 패턴 12개 암기</span></li>
+  </ul>
+
+  <div style="font-size:13px;font-weight:700;color:var(--gold);margin:20px 0 12px">⚙️ 문법 (균형 있게 완료)</div>
+  <ul class="checklist" id="cl2">
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">음운 현상 4유형 (교체·탈락·첨가·축약) 기출 단어 14개 분석</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">비음화·유음화·경음화 실전 단어 완료</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">품사 9가지 + 품사의 통용 사례 (만큼·들)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">파생어·합성어 구분 기출 12개 완료</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">높임법 3가지 + 어휘 암기 (주무시다·잡수시다·드리다·여쭙다)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">서술어 자릿수 1·2·3 + 이중 주어 구문</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">피동·사동 접미사 + 이중 피동 오류 패턴</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">불규칙 활용 6유형 (ㅂ·ㄷ·ㅡ탈락·ㅎ·르·우)</span></li>
+  </ul>
+
+  <div style="font-size:13px;font-weight:700;color:var(--teal);margin:20px 0 12px">📜 문학 ★약점 보강</div>
+  <ul class="checklist" id="cl3">
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">문학 감상 5단계 (화자→정서→기법→시어→주제) 습관화</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">표현 기법 10가지 암기 (직유·은유·의인·반복·도치·설의·역설·반어·점층·대구)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">현대시 기출 10작품 감상 포인트 정리 (자화상·눈·저문강 등)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">고전시가 형식 암기 (향가·고려가요·시조·가사 각 특징)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">시조 3장 6구 4음보 + 종장 첫 음절 3자 규칙</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">가시리·상춘곡 등 기출 고전 작품 감상 완료</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">오답 패턴 5가지 숙지 (극단적 표현·근거 없는 추론 등)</span></li>
+  </ul>
+
+  <div style="font-size:13px;font-weight:700;color:var(--blue);margin:20px 0 12px">🀄 한자·성어 ★약점 보강</div>
+  <ul class="checklist" id="cl4">
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">한자성어 1~25번 완료 (면종복배·교언영색·호가호위 등)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">한자성어 26~50번 완료 (와신상담·새옹지마·모순 등)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">성어 혼동 쌍 구분 (견강부회 vs 부화뇌동 / 연목구어 vs 상산구어)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">기출 한자어 어휘 100개 암기 (한자어 리스트 별도 제작 예정)</span></li>
+  </ul>
+
+  <div style="font-size:13px;font-weight:700;color:var(--green);margin:20px 0 12px">📚 비문학 + 기출</div>
+  <ul class="checklist" id="cl5">
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">비문학 5단계 풀이법 숙지</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">접속어 4유형 암기 (역접·인과·예시·부연)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">설명 방식 5가지 (정의·예시·비교·분류·인과)</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">군무원 기출 2023년 풀기 + 오답 정리</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">군무원 기출 2022년 풀기 + 오답 정리</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">군무원 기출 2025년 풀기 + 시간 재기</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">군무원 기출 2019~2021년 풀기</span></li>
+    <li><div class="chk" onclick="toggleCheck(this)"></div><span class="chk-text">전체 오답 유형 패턴 노트 정리</span></li>
+  </ul>
+
+  <div style="margin-top:24px;padding:20px;background:var(--bg2);border:1.5px solid var(--border);border-radius:12px;text-align:center">
+    <div style="font-size:13px;color:var(--text2);margin-bottom:8px">전체 체크리스트 완료율</div>
+    <div style="font-size:36px;font-weight:900;font-family:'JetBrains Mono',monospace;color:var(--green)" id="checkPct">0%</div>
+    <div style="font-size:12px;color:var(--text3);margin-top:4px"><span id="checkNum">0</span> / <span id="checkTot">0</span> 완료</div>
+  </div>
+
+</section>
+</div><!-- end panel-check -->
+
+<script>
+// ── TAB SWITCHING ──
+function showTab(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('panel-' + id).classList.add('active');
+  event.currentTarget.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ── CARD TOGGLE ──
+function toggleDone(card) {
+  card.classList.toggle('done');
+  updateProgress();
+  saveState();
+}
+
+// ── CHECKLIST TOGGLE ──
+function toggleCheck(chk) {
+  chk.classList.toggle('checked');
+  const txt = chk.nextElementSibling;
+  txt.classList.toggle('done-text');
+  updateCheckProgress();
+  saveState();
+}
+
+// ── PROGRESS ──
+function updateProgress() {
+  const all = document.querySelectorAll('.card, .hj-card');
+  const done = document.querySelectorAll('.card.done, .hj-card.done');
+  const pct = Math.round(done.length / Math.max(all.length, 1) * 100);
+  document.getElementById('pNum').textContent = done.length;
+  document.getElementById('pTotal').textContent = all.length;
+  document.getElementById('pFill').style.width = pct + '%';
+}
+
+function updateCheckProgress() {
+  const all = document.querySelectorAll('.chk');
+  const done = document.querySelectorAll('.chk.checked');
+  const pct = Math.round(done.length / Math.max(all.length, 1) * 100);
+  document.getElementById('checkPct').textContent = pct + '%';
+  document.getElementById('checkNum').textContent = done.length;
+  document.getElementById('checkTot').textContent = all.length;
+}
+
+// ── SAVE / RESTORE ──
+function saveState() {
+  try {
+    const cards = {};
+    document.querySelectorAll('.card, .hj-card').forEach((c, i) => { cards[i] = c.classList.contains('done'); });
+    const checks = {};
+    document.querySelectorAll('.chk').forEach((c, i) => { checks[i] = c.classList.contains('checked'); });
+    sessionStorage.setItem('gm_cards', JSON.stringify(cards));
+    sessionStorage.setItem('gm_checks', JSON.stringify(checks));
+  } catch(e) {}
+}
+
+function resetAll() {
+  if (!confirm('모든 학습 진도를 초기화할까요?')) return;
+  document.querySelectorAll('.card.done, .hj-card.done').forEach(c => c.classList.remove('done'));
+  document.querySelectorAll('.chk.checked').forEach(c => {
+    c.classList.remove('checked');
+    if (c.nextElementSibling) c.nextElementSibling.classList.remove('done-text');
+  });
+  updateProgress();
+  updateCheckProgress();
+  try { sessionStorage.removeItem('gm_cards'); sessionStorage.removeItem('gm_checks'); } catch(e) {}
+}
+
+// ── INIT ──
+document.addEventListener('DOMContentLoaded', () => {
+  try {
+    const cards = JSON.parse(sessionStorage.getItem('gm_cards') || '{}');
+    document.querySelectorAll('.card, .hj-card').forEach((c, i) => { if (cards[i]) c.classList.add('done'); });
+    const checks = JSON.parse(sessionStorage.getItem('gm_checks') || '{}');
+    document.querySelectorAll('.chk').forEach((c, i) => {
+      if (checks[i]) {
+        c.classList.add('checked');
+        if (c.nextElementSibling) c.nextElementSibling.classList.add('done-text');
+      }
+    });
+  } catch(e) {}
+  updateProgress();
+  updateCheckProgress();
+});
+</script>
+</body>
+</html>

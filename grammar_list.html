@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>문법 핵심 암기 리스트 | 2019~2025 기출 완전 분석</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f0f4f8;
+  --bg2: #ffffff;
+  --bg3: #e6edf5;
+  --border: #d4dde8;
+  --border2: #b8c8d8;
+  --text: #131c28;
+  --text2: #445566;
+  --text3: #8899aa;
+  --blue: #1a4a8a;
+  --blue-bg: #eef3fb;
+  --blue-border: #b8ccf0;
+  --teal: #0e6b6b;
+  --teal-bg: #e8f6f6;
+  --teal-border: #99d4d4;
+  --red: #a81c2a;
+  --red-bg: #fdf0f1;
+  --red-border: #f0b8bc;
+  --green: #1a6a3a;
+  --green-bg: #edf8f2;
+  --green-border: #99ddb8;
+  --orange: #8a4200;
+  --orange-bg: #fdf5ee;
+  --orange-border: #f0d0a8;
+  --purple: #4a1a7a;
+  --purple-bg: #f4eeff;
+  --purple-border: #c8a8f0;
+  --gold: #6a4800;
+  --gold-bg: #fdfaee;
+  --gold-border: #e8d488;
+  --tag-h: 20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',sans-serif;font-size:14px;line-height:1.65;max-width:960px;margin:0 auto;padding-bottom:80px}
+
+/* HEADER */
+header{background:linear-gradient(135deg,#131c28 0%,#1e3050 60%,#131c28 100%);color:#f0f4f8;padding:42px 36px 34px;overflow:hidden;position:relative}
+header::after{content:'문법';position:absolute;right:-10px;bottom:-30px;font-size:130px;font-weight:900;color:rgba(255,255,255,0.035);pointer-events:none}
+.h-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.65);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 12px;border-radius:4px;margin-bottom:16px}
+h1{font-size:clamp(20px,4vw,30px);font-weight:900;line-height:1.3;margin-bottom:10px}
+h1 em{color:#68c5e8;font-style:normal}
+.h-sub{font-size:12px;color:rgba(255,255,255,0.5);margin-bottom:20px}
+.h-chips{display:flex;flex-wrap:wrap;gap:7px}
+.h-chip{padding:4px 12px;border-radius:100px;font-size:11px;font-weight:600;background:rgba(255,255,255,0.08);color:rgba(255,255,255,0.7);border:1px solid rgba(255,255,255,0.12)}
+
+/* PROGRESS */
+.progress-bar{background:var(--bg2);border-bottom:1px solid var(--border);padding:14px 36px;display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:100;flex-wrap:wrap}
+.prog-label{font-size:12px;color:var(--text3);font-weight:600;white-space:nowrap}
+.prog-track{flex:1;min-width:100px;height:6px;background:var(--bg3);border-radius:100px;overflow:hidden}
+.prog-fill{height:100%;background:linear-gradient(90deg,#1a4a8a,#2e7ae8);border-radius:100px;transition:width .5s ease}
+.prog-count{font-size:12px;font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--blue);white-space:nowrap}
+.reset-btn{font-size:11px;padding:5px 12px;border-radius:6px;background:var(--bg3);border:1px solid var(--border2);color:var(--text2);cursor:pointer;font-family:inherit;transition:all .2s}
+.reset-btn:hover{background:var(--border)}
+
+/* NAV */
+.section-nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px 36px;background:var(--bg2);border-bottom:1px solid var(--border);position:sticky;top:54px;z-index:99}
+.nav-btn{font-size:11px;font-weight:700;padding:5px 12px;border-radius:100px;background:var(--bg3);border:1px solid var(--border2);color:var(--text2);cursor:pointer;font-family:inherit;text-decoration:none;transition:all .15s}
+.nav-btn:hover{background:var(--text);color:var(--bg);border-color:var(--text)}
+
+/* SECTION */
+.sec-wrap{padding:30px 36px 0}
+.sec-title{display:flex;align-items:center;gap:12px;margin-bottom:18px;padding-bottom:14px;border-bottom:2.5px solid var(--text)}
+.sec-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.sec-num{font-size:10px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(--text3);margin-bottom:2px}
+h2{font-size:18px;font-weight:900}
+.freq{display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:900;padding:2px 7px;border-radius:100px;margin-left:6px;vertical-align:middle}
+.freq-3{background:#a81c2a;color:#fff}
+.freq-2{background:#8a4200;color:#fff}
+.freq-1{background:#8899aa;color:#fff}
+.sec-count{margin-left:auto;font-size:11px;font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--text3);background:var(--bg3);padding:3px 10px;border-radius:100px}
+section{margin-bottom:52px}
+
+/* CAT HEADER */
+.cat-hd{display:flex;align-items:center;gap:8px;padding:9px 14px;margin:16px 0 10px;border-radius:8px;font-size:12px;font-weight:700;border:1px solid;flex-wrap:wrap}
+
+/* CARD GRID */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:4px}
+.cards-3{grid-template-columns:1fr 1fr 1fr}
+.cards-1{grid-template-columns:1fr}
+
+/* CARD */
+.card{background:var(--bg2);border:1.5px solid var(--border);border-radius:12px;padding:14px 16px;cursor:pointer;transition:all .18s;position:relative;user-select:none}
+.card:hover{border-color:var(--border2);box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.card.done{background:var(--green-bg);border-color:var(--green-border)}
+.card.done::after{content:'✓';position:absolute;top:10px;right:12px;color:var(--green);font-size:14px;font-weight:900}
+.card-q{font-size:12px;font-weight:700;margin-bottom:7px;display:flex;align-items:flex-start;gap:7px;color:var(--text2)}
+.bad-mark{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:4px;background:var(--red-bg);border:1px solid var(--red-border);color:var(--red);font-size:10px;font-weight:900;flex-shrink:0;margin-top:1px}
+.ok-mark{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:4px;background:var(--green-bg);border:1px solid var(--green-border);color:var(--green);font-size:10px;font-weight:900;flex-shrink:0;margin-top:1px}
+.info-mark{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:4px;background:var(--blue-bg);border:1px solid var(--blue-border);color:var(--blue);font-size:10px;font-weight:900;flex-shrink:0;margin-top:1px}
+.cword{font-size:16px;font-weight:900;letter-spacing:-.3px;margin-bottom:6px}
+.bad{color:var(--red);text-decoration:line-through}
+.good{color:var(--green)}
+.tip{font-size:11px;color:var(--text2);margin-top:7px;line-height:1.7;padding-top:8px;border-top:1px solid var(--border)}
+.tip strong{color:var(--text)}
+.tip .r{color:var(--red);font-weight:700}
+.tip .g{color:var(--green);font-weight:700}
+.tip .b{color:var(--blue);font-weight:700}
+.tip .o{color:var(--orange);font-weight:700}
+.tip .p{color:var(--purple);font-weight:700}
+.tag{display:inline-block;height:var(--tag-h);line-height:var(--tag-h);padding:0 8px;border-radius:4px;font-size:10px;font-weight:700;margin-right:3px}
+.ty{background:var(--text);color:var(--bg)}
+.tr{background:var(--red-bg);border:1px solid var(--red-border);color:var(--red)}
+.tg{background:var(--green-bg);border:1px solid var(--green-border);color:var(--green)}
+.tb{background:var(--blue-bg);border:1px solid var(--blue-border);color:var(--blue)}
+.tp{background:var(--purple-bg);border:1px solid var(--purple-border);color:var(--purple)}
+.to{background:var(--orange-bg);border:1px solid var(--orange-border);color:var(--orange)}
+
+/* RULE BOX */
+.rule{background:var(--gold-bg);border:1.5px solid var(--gold-border);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.rule-t{font-size:12px;font-weight:900;color:var(--gold);margin-bottom:8px}
+.rule-b{font-size:13px;line-height:1.85;color:var(--text2)}
+.rule-b strong{color:var(--text)}
+
+/* TABLE */
+.mt{width:100%;border-collapse:collapse;font-size:12px;margin:6px 0}
+.mt th{background:var(--bg3);padding:7px 10px;text-align:left;font-weight:700;font-size:11px;letter-spacing:.3px;color:var(--text2);border-bottom:1px solid var(--border)}
+.mt td{padding:7px 10px;border-bottom:1px solid rgba(212,221,232,.55);vertical-align:top}
+.mt tr:last-child td{border-bottom:none}
+.mt tr:hover td{background:rgba(0,0,0,.015)}
+.mt .bad-c{color:var(--red);font-weight:700;text-decoration:line-through}
+.mt .ok-c{color:var(--green);font-weight:700}
+.mt .note{color:var(--text3);font-size:11px}
+
+/* COMPARE */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.cmp-item{padding:12px 14px;border-radius:10px;border:1.5px solid}
+.cmp-label{font-size:10px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
+.cmp-word{font-size:15px;font-weight:900;margin-bottom:6px}
+.cmp-desc{font-size:12px;color:var(--text2);line-height:1.6}
+
+.divider{height:1px;background:var(--border);margin:24px 0}
+
+/* QUIZ BOX */
+.qbox{background:var(--bg2);border:1.5px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.qbox-q{font-size:13px;font-weight:700;margin-bottom:10px;color:var(--text)}
+.qbox-choices{display:flex;flex-direction:column;gap:5px}
+.choice{font-size:12px;padding:7px 12px;border-radius:7px;background:var(--bg3);color:var(--text2);cursor:pointer;transition:all .15s;border:1px solid transparent}
+.choice:hover{background:var(--bg);border-color:var(--border2)}
+.choice.correct{background:var(--green-bg)!important;border-color:var(--green-border)!important;color:var(--green)!important;font-weight:700}
+.choice.wrong{background:var(--red-bg)!important;border-color:var(--red-border)!important;color:var(--red)!important;text-decoration:line-through}
+.qbox-ans{font-size:12px;color:var(--text2);margin-top:10px;padding:8px 12px;background:var(--blue-bg);border-radius:6px;border-left:3px solid var(--blue);display:none;line-height:1.7}
+
+@media(max-width:600px){
+  header,.sec-wrap{padding-left:18px;padding-right:18px}
+  .section-nav{padding:10px 18px;top:50px}
+  .progress-bar{padding:12px 18px;top:0}
+  .cards,.cards-3{grid-template-columns:1fr}
+  h1{font-size:20px}
+  .cmp{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="h-badge">⚙️ 기출 기반 문법 암기 리스트 2025</div>
+  <h1>문법 핵심 <em>완전 정리</em></h1>
+  <p class="h-sub">2019~2025 국회직·군무원 9급 기출 14개 시험지 전수 분석 · 실제 출제 유형 100% 반영</p>
+  <div class="h-chips">
+    <span class="h-chip">⚡ 음운 현상 4유형</span>
+    <span class="h-chip">🔬 형태론 파생·합성</span>
+    <span class="h-chip">🏗️ 문장 성분·서술어</span>
+    <span class="h-chip">🤲 높임법 3가지</span>
+    <span class="h-chip">🔄 피동·사동</span>
+    <span class="h-chip">📖 겹문장·안긴문장</span>
+    <span class="h-chip">📜 국어사</span>
+  </div>
+</header>
+
+<div class="progress-bar">
+  <span class="prog-label">학습 진도</span>
+  <div class="prog-track"><div class="prog-fill" id="pFill" style="width:0%"></div></div>
+  <span class="prog-count"><span id="pNum">0</span> / <span id="pTotal">0</span></span>
+  <button class="reset-btn" onclick="resetAll()">↺ 초기화</button>
+</div>
+
+<nav class="section-nav">
+  <a class="nav-btn" href="#s1">① 음운 현상</a>
+  <a class="nav-btn" href="#s2">② 비음화·유음화</a>
+  <a class="nav-btn" href="#s3">③ 품사·형태론</a>
+  <a class="nav-btn" href="#s4">④ 파생어·합성어</a>
+  <a class="nav-btn" href="#s5">⑤ 문장 성분</a>
+  <a class="nav-btn" href="#s6">⑥ 높임법</a>
+  <a class="nav-btn" href="#s7">⑦ 피동·사동</a>
+  <a class="nav-btn" href="#s8">⑧ 겹문장·안긴문장</a>
+  <a class="nav-btn" href="#s9">⑨ 단어의 의미</a>
+  <a class="nav-btn" href="#s10">⑩ 국어사</a>
+</nav>
+
+
+<!-- ① 음운 현상 -->
+<div class="sec-wrap" id="s1">
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:#eef3fb">⚡</div>
+  <div><div class="sec-num">Section 01</div><h2>음운 현상 4유형 <span class="freq freq-3">★★★ 최빈출</span></h2></div>
+  <span class="sec-count">28항목</span>
+</div>
+
+<div class="rule">
+  <div class="rule-t">📌 음운 현상 4가지 기본 틀 (2019·2022·2025 국회직 직접 출제)</div>
+  <div class="rule-b">
+    <strong class="b">㉠ 교체(대치)</strong>: XaY → XbY &nbsp;→&nbsp; 한 음운이 다른 음운으로 바뀜 &nbsp;<span style="color:var(--text3)">예) 국물[궁물]</span><br>
+    <strong class="r">㉡ 탈락</strong>: XaY → XY &nbsp;&nbsp;&nbsp;&nbsp;→&nbsp; 음운이 사라짐 &nbsp;<span style="color:var(--text3)">예) 좋으니[조으니]</span><br>
+    <strong class="g">㉢ 첨가</strong>: XY → XaY &nbsp;&nbsp;&nbsp;&nbsp;→&nbsp; 없던 음운이 생김 &nbsp;<span style="color:var(--text3)">예) 솜이불[솜니불]</span><br>
+    <strong class="o">㉣ 축약</strong>: XabY → XcY &nbsp;→&nbsp; 두 음운이 하나로 줄어듦 &nbsp;<span style="color:var(--text3)">예) 국화[구콰]</span>
+  </div>
+</div>
+
+<div class="cat-hd" style="background:var(--blue-bg);border-color:var(--blue-border);color:var(--blue)">
+  🎯 기출 단어별 음운 현상 분석 — 시험에 나온 단어만
+</div>
+
+<table class="mt">
+  <thead><tr><th>단어</th><th>발음</th><th>음운 현상</th><th>유형</th><th>출제</th></tr></thead>
+  <tbody>
+    <tr><td><strong>물난리</strong></td><td>[물랄리]</td><td>ㄴ→ㄹ (유음화) + ㄹ+ㄹ</td><td class="ok-c">교체+교체</td><td class="note">2019 국회직</td></tr>
+    <tr><td><strong>짧다</strong></td><td>[짤따]</td><td>ㄼ→ㄹ 탈락 + ㄷ경음화</td><td class="ok-c">탈락+교체</td><td class="note">2019 국회직</td></tr>
+    <tr><td><strong>따뜻하다</strong></td><td>[따뜨타다]</td><td>ㅅ탈락 + ㅎ축약(ㄷ+ㅎ→ㅌ)</td><td class="ok-c">탈락+축약</td><td class="note">2019·2022 국회직</td></tr>
+    <tr><td><strong>삯일</strong></td><td>[상닐]</td><td>ㄱ탈락+ㄴ첨가+비음화</td><td class="ok-c">탈락+첨가+교체</td><td class="note">2022 국회직</td></tr>
+    <tr><td><strong>맑지</strong></td><td>[막찌]</td><td>ㄺ→ㄱ 탈락 + ㅈ경음화</td><td class="ok-c">탈락+교체</td><td class="note">2025 국회직</td></tr>
+    <tr><td><strong>꽃잎</strong></td><td>[꼰닙]</td><td>음절끝중화(ㄷ) + ㄴ첨가 + 비음화</td><td class="ok-c">교체+첨가+교체</td><td class="note">2025 국회직</td></tr>
+    <tr><td><strong>잡혀</strong></td><td>[자펴]</td><td>음절끝중화 없음 + ㅂ+ㅎ→ㅍ 축약</td><td class="ok-c">교체+축약</td><td class="note">2025 국회직</td></tr>
+    <tr><td><strong>색연필</strong></td><td>[생년필]</td><td>ㄱ→ㅇ 비음화 + ㄴ첨가</td><td class="ok-c">교체+첨가</td><td class="note">2025 국회직</td></tr>
+    <tr><td><strong>굳히다</strong></td><td>[구치다]</td><td>ㄷ+ㅎ→ㅊ (구개음화+축약)</td><td class="ok-c">교체+축약</td><td class="note">2025 국회직</td></tr>
+    <tr><td><strong>신라</strong></td><td>[실라]</td><td>ㄴ→ㄹ 유음화</td><td class="ok-c">교체</td><td class="note">2020 국회직</td></tr>
+    <tr><td><strong>광한루</strong></td><td>[광:할루]</td><td>ㄴ→ㄹ 유음화</td><td class="ok-c">교체</td><td class="note">2020 국회직</td></tr>
+    <tr><td><strong>앓다</strong></td><td>[알타]</td><td>ㅎ탈락+ㄷ축약(ㄹ+ㄷ→ㄹ타)</td><td class="ok-c">탈락+교체</td><td class="note">2020 국회직</td></tr>
+    <tr><td><strong>긁는</strong></td><td>[긍는]</td><td>ㄺ→ㄱ탈락+비음화</td><td class="ok-c">탈락+교체</td><td class="note">2020 국회직</td></tr>
+    <tr><td><strong>막일</strong></td><td>[망닐]</td><td>ㄴ첨가+비음화</td><td class="ok-c">첨가+교체</td><td class="note">2019 국회직</td></tr>
+  </tbody>
+</table>
+
+<div class="cat-hd" style="background:var(--orange-bg);border-color:var(--orange-border);color:var(--orange);">
+  ⚠️ 헷갈리기 쉬운 음운 현상 구분
+</div>
+<div class="cards">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>자주 틀리는 포인트</div>
+    <div class="cword"><span class="bad">따뜻하다</span> → <span class="good">[따뜨타다]</span></div>
+    <div class="tip">① ㅅ <span class="r">탈락</span>: 따뜻+하→따뜨+하<br>② ㄷ+ㅎ → ㅌ <span class="o">축약</span>: 따뜨타다<br>∴ <strong>탈락+축약</strong> (첨가 ✗) <span class="tag ty">2022 국회직</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>자주 틀리는 포인트</div>
+    <div class="cword"><span class="bad">삯일</span> → <span class="good">[상닐]</span></div>
+    <div class="tip">① ㄱ <span class="r">탈락</span>: 삯→삭<br>② ㄴ <span class="g">첨가</span>: 삭+일→삭닐<br>③ ㄱ→ㅇ <span class="b">비음화(교체)</span>: 상닐<br>∴ <strong>탈락+첨가+교체</strong> <span class="tag ty">2022 국회직</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>음운 개수 변화 비교</div>
+    <div class="cword" style="font-size:14px">개수 줄어드는 것 vs 아닌 것</div>
+    <div class="tip"><span class="o">축약</span>: 2음운→1음운 → 개수 <strong>감소</strong><br><span class="r">탈락</span>: 1음운 사라짐 → 개수 <strong>감소</strong><br><span class="g">첨가</span>: 1음운 추가 → 개수 <strong>증가</strong><br><span class="b">교체</span>: 같은 개수 유지 → 개수 <strong>불변</strong></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>구개음화 vs 경구개화</div>
+    <div class="cword" style="font-size:14px">굳히다[구치다]</div>
+    <div class="tip"><span class="b">ㄷ+ㅎ</span> → <span class="g">ㅊ</span>: 교체(구개음화)+축약 동시 발생<br>※ <strong>'ㄷ이 ㅣ앞에서 ㅈ'</strong>도 구개음화 (교체만)<br>예) 굳이[구지] — 교체만</div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ② 비음화·유음화 -->
+<div class="sec-wrap" id="s2">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--teal-bg)">🔊</div>
+  <div><div class="sec-num">Section 02</div><h2>비음화·유음화·경음화 <span class="freq freq-3">★★★ 최빈출</span></h2></div>
+  <span class="sec-count">18항목</span>
+</div>
+
+<div class="rule">
+  <div class="rule-t">📌 비음화 — 뒤에서 앞을 잡아당기는 교체</div>
+  <div class="rule-b">
+    <strong>ㄱ·ㄷ·ㅂ + ㄴ·ㅁ →</strong> 앞 자음이 <span class="g">ㅇ·ㄴ·ㅁ</span>으로 바뀜<br>
+    국물[궁물] / 먹는[멍는] / 섭리[섬니] / 백마[뱅마] / 왕십리[왕심니]
+  </div>
+</div>
+<div class="rule">
+  <div class="rule-t">📌 유음화 — ㄴ이 ㄹ로 바뀌거나 ㄹ이 ㄴ으로 바뀌는 교체</div>
+  <div class="rule-b">
+    <strong>ㄹ + ㄴ 또는 ㄴ + ㄹ → ㄹㄹ</strong> (유음화)<br>
+    신라[실라] / 광한루[광:할루] / 줄넘기[줄렘끼] / 결단력[결딴녁]<br>
+    <span style="color:var(--red3)">예외: ㄹ뒤에 ㄴ→ㄹ 바뀌는 것이 원칙이나 비음화 우선인 경우도 있음</span>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>흔한 오답</div>
+    <div class="cword"><span class="bad">[줄넘끼]</span> → <span class="good">[줄렘끼]</span></div>
+    <div class="tip">줄넘기: ㄹ+ㄴ → 유음화 → <strong>[줄렘끼]</strong><br>∴ 단순히 [줄넘끼]로 읽으면 오답! <span class="tag ty">2023 국회직</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>흔한 오답</div>
+    <div class="cword"><span class="bad">[결단녁]</span> → <span class="good">[결딴녁]</span></div>
+    <div class="tip">결단력: ㄹ+ㄹ 만남 → <strong>유음화[결딴녁]</strong><br>ㄴ→ㄹ(유음화)+ㄹ+ㄷ→ㄷ(경음화)<br><span class="tag ty">2021·2023 군무원</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>비음화 실전 적용</div>
+    <div class="cword" style="font-size:14px">백마[뱅마] / 왕십리[왕심니]</div>
+    <div class="tip">백마: ㄱ+ㅁ → ㅇ(비음화) → [뱅마]<br>왕십리: ㅂ+ㄹ → ㅁ+ㄴ(비음화+유음화) → [왕심니]<br><span class="tag ty">2024 국회직 로마자 연계</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>경음화 실전 적용</div>
+    <div class="cword" style="font-size:14px">받침+ㄱㄷㅂㅅㅈ → 된소리</div>
+    <div class="tip">맑지[막찌]: ㄺ탈락→ㄱ+ㅈ경음화<br>결단력[결딴녁]: ㄹ다음 ㄷ→ㄸ<br>술잔[술짠]: ㄹ뒤 ㅈ→ㅉ <span class="tag ty">2023 국회직</span></div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ③ 품사·형태론 -->
+<div class="sec-wrap" id="s3">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--purple-bg)">🔬</div>
+  <div><div class="sec-num">Section 03</div><h2>품사 분류 · 형태론 <span class="freq freq-3">★★★ 최빈출</span></h2></div>
+  <span class="sec-count">24항목</span>
+</div>
+
+<div class="rule">
+  <div class="rule-t">📌 9품사 분류 원리</div>
+  <div class="rule-b">
+    <strong>불변어</strong>: 명사·대명사·수사·관형사·부사·감탄사·조사<br>
+    <strong>가변어(활용)</strong>: 동사·형용사<br>
+    <strong>체언</strong>(명·대·수) / <strong>용언</strong>(동·형) / <strong>수식언</strong>(관·부) / <strong>독립언</strong>(감) / <strong>관계언</strong>(조)
+  </div>
+</div>
+
+<div class="cat-hd" style="background:var(--purple-bg);border-color:var(--purple-border);color:var(--purple)">
+  🔍 품사 구별 — 기출 자주 나오는 경계 사례
+</div>
+<div class="cards">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="info-mark">i</span>관형사 vs 수사</div>
+    <div class="cword" style="font-size:14px">열 사람 vs 열을 배우면</div>
+    <div class="tip"><span class="b">수 관형사</span>: 체언 앞에서 꾸밈 → '<strong>열</strong> 사람'<br><span class="g">수사</span>: 홀로 쓰이거나 조사 붙음 → '<strong>열</strong>을 배우면'<br><span class="tag ty">2023 군무원 출제</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="info-mark">i</span>품사의 통용</div>
+    <div class="cword" style="font-size:14px">만큼 — 의존명사 vs 조사</div>
+    <div class="tip"><span class="b">의존명사</span>: 용언 뒤 → '할 <strong>만큼</strong>'(띄어씀)<br><span class="g">조사</span>: 체언 뒤 → '나<strong>만큼</strong>'(붙여씀)<br>같은 단어가 맥락에 따라 품사 달라짐! <span class="tag ty">2025 군무원</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="info-mark">i</span>'들'의 품사</div>
+    <div class="cword" style="font-size:14px">들판 vs 안녕들 하세요</div>
+    <div class="tip"><span class="r">명사</span>: '들판'의 '들' (혼자 쓰임)<br><span class="b">접미사</span>: '너희들', '선생님들' (복수 접미사)<br><span class="g">보조사</span>: '안녕들 하세요' (복수 주어 표시)<br><span class="tag ty">2024 국회직 출제</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>국어 문법 특징 오답</div>
+    <div class="cword" style="font-size:14px">꾸미는 말이 꾸밈 받는 말 <span class="bad">뒤</span>에?</div>
+    <div class="tip">국어는 수식어가 피수식어 <span class="r">앞</span>에 온다<br>'뒤에 온다'는 틀린 선택지 → <span class="r">오답!</span><br>영어(수식어 뒤)와 반대 방향 <span class="tag ty">2022 국회직 오답</span></div>
+  </div>
+</div>
+
+<div class="cat-hd" style="background:var(--orange-bg);border-color:var(--orange-border);color:var(--orange)">
+  📋 불규칙 활용 — 기출 직출 유형
+</div>
+<table class="mt">
+  <thead><tr><th>유형</th><th>예시</th><th>활용형</th><th>특징</th><th>출제</th></tr></thead>
+  <tbody>
+    <tr><td><strong>ㅂ불규칙</strong></td><td>덥다/춥다</td><td>더워/추워 (ㅂ→우)</td><td>ㅂ탈락+우 첨가</td><td class="note">2023 국회직</td></tr>
+    <tr><td><strong>ㄷ불규칙</strong></td><td>걷다/묻다</td><td>걸어/물어 (ㄷ→ㄹ)</td><td>모음 앞에서만</td><td class="note">2023 국회직</td></tr>
+    <tr><td><strong>ㅡ탈락</strong></td><td>쓰다/크다</td><td>써/커 (ㅡ탈락)</td><td>ㅡ+아어→ㅡ탈락</td><td class="note">자주 출제</td></tr>
+    <tr><td><strong>ㅎ불규칙</strong></td><td>파랗다/빨갛다</td><td>파래/빨개</td><td>ㅎ탈락+에/이</td><td class="note">2023 국회직</td></tr>
+    <tr><td><strong>르불규칙</strong></td><td>부르다/모르다</td><td>불러/몰라 (ㄹ첨가)</td><td>아·어 앞 ㄹ첨가</td><td class="note">자주 출제</td></tr>
+    <tr><td><strong>우불규칙</strong></td><td>푸다</td><td>퍼 (우→어)</td><td>'푸다'만 해당</td><td class="note">2023 국회직</td></tr>
+  </tbody>
+</table>
+<div class="cards" style="margin-top:10px">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>ㄷ불규칙 구별 핵심</div>
+    <div class="cword" style="font-size:14px"><span class="bad">걷다(걸어)</span> ≠ <span class="good">묻다(묻어)</span></div>
+    <div class="tip"><span class="r">걷다</span>(보행): ㄷ불규칙 → <strong>걸어</strong><br><span class="g">묻다</span>(매장): 규칙 → <strong>묻어</strong><br><span class="b">묻다</span>(질문): ㄷ불규칙 → <strong>물어</strong><br><span class="tag ty">2023 국회직 핵심 문제</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>ㅂ불규칙 vs 규칙 구별</div>
+    <div class="cword" style="font-size:14px"><span class="bad">잡다(잡아)</span> ≠ <span class="good">덥다(더워)</span></div>
+    <div class="tip"><span class="r">잡다</span>: ㅂ규칙 → <strong>잡아</strong><br><span class="g">덥다</span>: ㅂ불규칙 → <strong>더워</strong> (ㅂ→우)<br>규칙형: 입다·잡다·씹다 등</div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ④ 파생어·합성어 -->
+<div class="sec-wrap" id="s4">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--teal-bg)">🔗</div>
+  <div><div class="sec-num">Section 04</div><h2>파생어 · 합성어 구분 <span class="freq freq-2">★★ 빈출</span></h2></div>
+  <span class="sec-count">20항목</span>
+</div>
+
+<div class="rule">
+  <div class="rule-t">📌 핵심 구분 원리</div>
+  <div class="rule-b">
+    <strong class="b">합성어</strong>: 어근 + 어근 → 논밭, 덮밥, 밤나무, 날고기<br>
+    <strong class="g">파생어</strong>: 어근 + 접사(or 접사 + 어근) → 풋사랑, 탐스럽다, 먹이<br>
+    ※ 접사 특징: 독립적으로 쓰이지 못함, 실질 의미 없음
+  </div>
+</div>
+
+<div class="cat-hd" style="background:var(--teal-bg);border-color:var(--teal-border);color:var(--teal)">
+  📋 파생어 기출 예시 분류표
+</div>
+<table class="mt">
+  <thead><tr><th>단어</th><th>구조</th><th>분류</th><th>근거</th><th>출제</th></tr></thead>
+  <tbody>
+    <tr><td><strong>어른스럽다</strong></td><td>어른+스럽다</td><td class="ok-c">파생어</td><td>'-스럽다'=접미사</td><td class="note">2022 국회직</td></tr>
+    <tr><td><strong>끓이다</strong></td><td>끓+이+다</td><td class="ok-c">파생어(사동)</td><td>'-이-'=사동 접미사</td><td class="note">2022 국회직</td></tr>
+    <tr><td><strong>짓밟다</strong></td><td>짓+밟다</td><td class="ok-c">파생어</td><td>'짓-'=접두사</td><td class="note">2022 국회직</td></tr>
+    <tr><td><strong>먹이</strong></td><td>먹+이</td><td class="ok-c">파생어</td><td>'-이'=명사 파생 접미사</td><td class="note">2022 국회직</td></tr>
+    <tr><td><strong>살펴보다</strong></td><td>살펴+보다</td><td class="bad-c">합성어</td><td>두 용언 어근의 결합</td><td class="note">2022 군무원</td></tr>
+    <tr><td><strong>교육자답다</strong></td><td>교육자+답다</td><td class="ok-c">파생어</td><td>'-답다'=접미사</td><td class="note">2022 군무원</td></tr>
+    <tr><td><strong>풋사랑</strong></td><td>풋-+사랑</td><td class="ok-c">파생어</td><td>'풋-'=접두사</td><td class="note">2023 국회직</td></tr>
+    <tr><td><strong>맨발</strong></td><td>맨-+발</td><td class="ok-c">파생어</td><td>'맨-'=접두사</td><td class="note">2023 국회직</td></tr>
+    <tr><td><strong>말벌</strong></td><td>말+벌</td><td class="bad-c">합성어</td><td>'말'=어근(크다는 의미)</td><td class="note">2023 국회직</td></tr>
+    <tr><td><strong>날짐승</strong></td><td>날+짐승</td><td class="bad-c">합성어</td><td>'날-'=어근(날다)</td><td class="note">2023 국회직</td></tr>
+    <tr><td><strong>날고기</strong></td><td>날+고기</td><td class="bad-c">합성어</td><td>'날-'=어근(익히지 않은)</td><td class="note">2020 국회직</td></tr>
+    <tr><td><strong>도시락</strong></td><td>도시락</td><td class="bad-c">단일어</td><td>더 이상 분석 불가</td><td class="note">2020 군무원</td></tr>
+  </tbody>
+</table>
+<div class="cards" style="margin-top:10px">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="info-mark">i</span>접두사 짓- 의미</div>
+    <div class="cword" style="font-size:14px">짓밟다, 짓누르다</div>
+    <div class="tip"><span class="b">'짓-'</span> 접두사: 용언 어근 앞에 붙어 '<strong>함부로, 마구</strong>'의 뜻을 더함<br>짓밟다, 짓누르다, 짓이기다, 짓뭉개다<br><span class="tag ty">2022 국회직 출제 포인트</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="info-mark">i</span>품사 전성 파생</div>
+    <div class="cword" style="font-size:14px">끓이다(동→동), 먹이(동→명)</div>
+    <div class="tip">끓이다: 동사+'-이-'→동사(사동) → <span class="b">품사 안 바뀜</span><br>먹이: 동사+'-이'→명사 → <span class="g">품사 바뀜</span><br><span class="tag ty">2022 국회직 파생어 설명 포인트</span></div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ⑤ 문장 성분 -->
+<div class="sec-wrap" id="s5">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--blue-bg)">🏗️</div>
+  <div><div class="sec-num">Section 05</div><h2>문장 성분 · 서술어 자릿수 <span class="freq freq-3">★★★ 최빈출</span></h2></div>
+  <span class="sec-count">22항목</span>
+</div>
+
+<div class="rule">
+  <div class="rule-t">📌 문장 성분 7가지</div>
+  <div class="rule-b">
+    주성분: <strong class="b">주어·서술어·목적어·보어</strong><br>
+    부속성분: <strong class="g">관형어·부사어</strong><br>
+    독립성분: <strong class="o">독립어</strong><br>
+    ※ <span class="r">보어</span>: '되다·아니다' 앞에 오는 필수 성분 (예: 영수가 <u>회장이</u> 되었다)
+  </div>
+</div>
+
+<div class="cat-hd" style="background:var(--red-bg);border-color:var(--red-border);color:var(--red)">
+  ⚠️ 서술어 자릿수 — 2025 군무원 직접 출제
+</div>
+<table class="mt">
+  <thead><tr><th>자릿수</th><th>특징</th><th>예시</th><th>서술어</th></tr></thead>
+  <tbody>
+    <tr><td><strong>한 자리</strong></td><td>주어만 필요</td><td>눈이 내린다 / 꽃이 핀다</td><td>자동사·형용사</td></tr>
+    <tr><td><strong>두 자리</strong></td><td>주어+목적어 or 주어+보어 or 주어+부사어</td><td>경미가 입김을 분다<br>눈이 비로 변한다</td><td>타동사/되다·아니다</td></tr>
+    <tr><td><strong>세 자리</strong></td><td>주어+목적어+부사어</td><td>영수가 어머니께 편지를 드렸다</td><td>수여동사</td></tr>
+  </tbody>
+</table>
+
+<div class="cards" style="margin-top:10px">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>주어 혼동 유형 — 2021 국회직</div>
+    <div class="cword" style="font-size:14px">우리 학교<span class="bad">가</span> 운동장이 좁다</div>
+    <div class="tip">'우리 학교가' → <span class="b">주어</span> (주격조사 '가')<br>'운동장이 좁다' → <span class="g">서술절</span> 전체가 서술어<br>이중 주어 구문: 국어의 특징! <span class="tag ty">2021 국회직</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>부사어 자리 혼동</div>
+    <div class="cword" style="font-size:14px">분다(<span class="bad">한 자리</span>) ✗ → <span class="good">두 자리</span></div>
+    <div class="tip">'경미가 입김을 <strong>분다</strong>' → '불다'는 주어+목적어 필요<br>∴ 두 자리 서술어. '분다' = <span class="b">한 자리</span> 오답 선택지 주의<br><span class="tag ty">2025 군무원 선택지 ②번</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>문장 호응 오류 유형 — 2025 국회직</div>
+    <div class="cword" style="font-size:14px">여간 탐스럽다 → <span class="good">여간 탐스럽지 않다</span></div>
+    <div class="tip"><span class="r">'여간'</span>: 반드시 부정 표현과 호응<br>'여간 ~지 않다/않게'로 써야 함<br>'들에 핀 장미꽃이 여간 탐스럽다' → <span class="r">오답</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>호응 오류 추가 패턴</div>
+    <div class="cword" style="font-size:14px">설마 ~겠니 / 비록 ~지만</div>
+    <div class="tip"><span class="b">설마</span> + 부정/의문: '설마 ~겠니/않겠지'<br><span class="g">비록</span> + 역접: '비록 ~지만/더라도'<br><span class="o">결코</span> + 부정: '결코 ~않다/못하다'</div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ⑥ 높임법 -->
+<div class="sec-wrap" id="s6">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--gold-bg)">🤲</div>
+  <div><div class="sec-num">Section 06</div><h2>높임법 3가지 <span class="freq freq-3">★★★ 최빈출</span></h2></div>
+  <span class="sec-count">18항목</span>
+</div>
+
+<div class="rule">
+  <div class="rule-t">📌 높임법 3분류 — 2019·2020·2023·2025 매년 출제</div>
+  <div class="rule-b">
+    <strong class="b">주체 높임</strong>: 서술의 주체(주어)를 높임 → '-시-', 계시다·드시다·주무시다·잡수시다<br>
+    <strong class="g">객체 높임</strong>: 목적어·부사어 대상을 높임 → 드리다·여쭙다·모시다·뵙다<br>
+    <strong class="o">상대 높임</strong>: 청자(듣는 이)를 높임 → 합쇼체·해요체·해체·해라체 등 종결어미
+  </div>
+</div>
+
+<div class="cat-hd" style="background:var(--gold-bg);border-color:var(--gold-border);color:var(--gold)">
+  🎯 기출 직출 높임법 문장 분석
+</div>
+<table class="mt">
+  <thead><tr><th>문장</th><th>주체 높임</th><th>객체 높임</th><th>상대 높임</th><th>출제</th></tr></thead>
+  <tbody>
+    <tr><td>할아버지께서는 귀가 어두우시다</td><td class="ok-c">○ (-시-)</td><td>✗</td><td>✗ (종결어미 없음)</td><td class="note">2020 국회직</td></tr>
+    <tr><td>저는 선생님께 선물로 드렸습니다</td><td>✗</td><td class="ok-c">○ (드리다)</td><td class="ok-c">○ (-습니다)</td><td class="note">2020 국회직</td></tr>
+    <tr><td>할머니께서 케이크를 잘 잡수셨다</td><td class="ok-c">○ (잡수시다)</td><td>✗</td><td>✗</td><td class="note">2019 국회직</td></tr>
+    <tr><td>사돈어른께 안부를 여쭈었다</td><td>✗</td><td class="ok-c">○ (여쭙다)</td><td>✗</td><td class="note">2023 국회직</td></tr>
+    <tr><td>어머니의 얼굴에 눈물이 가실 날</td><td>✗</td><td>✗</td><td>✗ (3인칭)</td><td class="note">2023 국회직 (오답 선택지)</td></tr>
+    <tr><td>다른 모자를 보여 드리지요</td><td>✗</td><td class="ok-c">○ (드리다)</td><td class="ok-c">○ (-지요)</td><td class="note">2025 군무원</td></tr>
+    <tr><td>궁금하시면 제게 여쭈어보세요</td><td class="ok-c">○ (-시-)</td><td class="ok-c">○ (여쭙다)</td><td class="ok-c">○ (-세요)</td><td class="note">2025 군무원 (오답)</td></tr>
+  </tbody>
+</table>
+
+<div class="cards" style="margin-top:10px">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>헷갈리는 오답 포인트</div>
+    <div class="cword" style="font-size:14px">'가실' = 높임? ✗</div>
+    <div class="tip">'어머니의 얼굴에 눈물이 <strong>가실</strong> 날이 없다'<br>→ 주어가 <span class="r">'눈물'</span>이므로 주체 높임 아님<br>'-시-'가 있어도 높이는 대상이 어머니가 아닌 경우 주의 <span class="tag ty">2023 오답</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>잘못된 높임 표현</div>
+    <div class="cword" style="font-size:14px"><span class="bad">궁금하시면 제게 여쭈어보세요</span></div>
+    <div class="tip">'궁금하시면': 상대를 높이려는 의도인데<br>→ 청자 본인의 감정에 '-시-' 붙이는 <span class="r">과잉 높임 오류</span><br>올바른 표현: '궁금<strong>하면</strong> 제게 여쭤보세요' <span class="tag ty">2025 군무원</span></div>
+  </div>
+</div>
+
+<div class="rule" style="margin-top:12px">
+  <div class="rule-t">📌 주체 높임 어휘 — 반드시 암기</div>
+  <div class="rule-b">
+    자다→<strong class="g">주무시다</strong> / 먹다→<strong class="g">잡수시다·드시다</strong> / 있다→<strong class="g">계시다</strong><br>
+    죽다→<strong class="g">돌아가시다</strong> / 말하다→<strong class="g">말씀하시다</strong>
+  </div>
+</div>
+<div class="rule">
+  <div class="rule-t">📌 객체 높임 어휘 — 반드시 암기</div>
+  <div class="rule-b">
+    주다→<strong class="g">드리다</strong> / 데리다→<strong class="g">모시다</strong> / 묻다→<strong class="g">여쭙다·여쭈다</strong><br>
+    보다→<strong class="g">뵙다·뵈다</strong> / 알다→<strong class="g">아뢰다</strong>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ⑦ 피동·사동 -->
+<div class="sec-wrap" id="s7">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--orange-bg)">🔄</div>
+  <div><div class="sec-num">Section 07</div><h2>피동 · 사동 <span class="freq freq-2">★★ 빈출</span></h2></div>
+  <span class="sec-count">16항목</span>
+</div>
+
+<div class="cmp">
+  <div class="cmp-item" style="background:var(--blue-bg);border-color:var(--blue-border)">
+    <div class="cmp-label" style="color:var(--blue)">피동 (被動)</div>
+    <div class="cmp-word">남의 행동을 입음</div>
+    <div class="cmp-desc">접미사: <strong>-이, -히, -리, -기</strong><br>보이다·잡히다·물리다·안기다<br>단형 피동: 접미사 이용<br>장형 피동: -아/어지다</div>
+  </div>
+  <div class="cmp-item" style="background:var(--orange-bg);border-color:var(--orange-border)">
+    <div class="cmp-label" style="color:var(--orange)">사동 (使動)</div>
+    <div class="cmp-word">남에게 행동하게 함</div>
+    <div class="cmp-desc">접미사: <strong>-이, -히, -리, -기, -우, -구, -추</strong><br>먹이다·익히다·날리다·웃기다<br>울리다·돋구다·맞추다<br>장형 사동: -게 하다</div>
+  </div>
+</div>
+
+<table class="mt">
+  <thead><tr><th>어간</th><th>피동사</th><th>사동사</th><th>구별 방법</th><th>출제</th></tr></thead>
+  <tbody>
+    <tr><td><strong>보다</strong></td><td>보이다 (남에게 보임)</td><td>보이다 (보게 함)</td><td>형태 같으나 맥락으로 구별</td><td class="note">2020 군무원</td></tr>
+    <tr><td><strong>잡다</strong></td><td>잡히다</td><td>잡히다</td><td>잡혀간다(피동)/잡혀보내다(사동)</td><td class="note">2020 군무원</td></tr>
+    <tr><td><strong>기울다</strong></td><td>기울이다 (피동)</td><td>—</td><td>'기울이다'=피동사 <span class="tag tr">2021 군무원</span></td><td class="note">2021 군무원</td></tr>
+    <tr><td><strong>눈</strong>(쌓임)</td><td>—</td><td class="bad-c">쌓여 갔다→사동? ✗</td><td>'쌓이다'=피동 / 자동사 활용</td><td class="note">2025 군무원 오답</td></tr>
+    <tr><td><strong>익다</strong></td><td>—</td><td>익히다 (-히-)</td><td>'익혀 먹어야' = 사동 ✓</td><td class="note">2025 군무원</td></tr>
+    <tr><td><strong>울다</strong></td><td>—</td><td>울리다 (-리-)</td><td>'아이를 울렸다' = 사동 ✓</td><td class="note">2025 군무원</td></tr>
+  </tbody>
+</table>
+
+<div class="cards" style="margin-top:10px">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>사동 오답 — 2025 군무원</div>
+    <div class="cword" style="font-size:14px"><span class="bad">눈들이 쌓여 갔다</span> = 사동? ✗</div>
+    <div class="tip">'쌓이다'는 <span class="r">피동사</span>이지 사동사가 아님<br>사동: 남에게 '쌓게 하다' → '~을 쌓였다'로 쓰면 어색<br>∴ 사동 접미사로 만들어진 타동사에 해당하지 않음</div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>이중 피동 오류</div>
+    <div class="cword" style="font-size:14px"><span class="bad">비상문이 열려져 있어</span></div>
+    <div class="tip">'열리다'(피동) + '-어지다'(피동) → <span class="r">이중 피동 오류</span><br>올바른 표현: '비상문이 <strong>열려</strong> 있어' 또는 '열어 놓아'<br><span class="tag ty">2021 국회직 오답 선택지</span></div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ⑧ 겹문장 -->
+<div class="sec-wrap" id="s8">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--green-bg)">📖</div>
+  <div><div class="sec-num">Section 08</div><h2>겹문장 · 안긴문장 <span class="freq freq-2">★★ 빈출</span></h2></div>
+  <span class="sec-count">16항목</span>
+</div>
+
+<div class="rule">
+  <div class="rule-t">📌 문장 구조 분류</div>
+  <div class="rule-b">
+    <strong class="b">홑문장</strong>: 주어+서술어가 하나 → '어제 빨간 모자를 샀다'<br>
+    <strong class="g">겹문장</strong>: ① 이어진문장 ② 안은문장<br>
+    이어진문장: 대등(그리고·그러나·그러므로) / 종속(~면·~때·~어서)<br>
+    안은문장: 명사절·관형절·부사절·서술절·인용절
+  </div>
+</div>
+
+<div class="cat-hd" style="background:var(--green-bg);border-color:var(--green-border);color:var(--green)">
+  🎯 안긴문장 5가지 — 기출 직출 예시
+</div>
+<table class="mt">
+  <thead><tr><th>종류</th><th>표지</th><th>기출 예시</th><th>출제</th></tr></thead>
+  <tbody>
+    <tr><td><strong>명사절</strong></td><td>-음, -기</td><td>나는 [그 사람이 정직<strong>함</strong>]을 믿는다</td><td class="note">2022 국회직</td></tr>
+    <tr><td><strong>관형절</strong></td><td>-는, -ㄴ, -ㄹ</td><td>그녀는 [내가 모르<strong>는</strong>] 노래를 불렀다</td><td class="note">2022 국회직</td></tr>
+    <tr><td><strong>부사절</strong></td><td>-게, -이, -도록</td><td>그는 [아무도 모르<strong>게</strong>] 떠났다</td><td class="note">자주 출제</td></tr>
+    <tr><td><strong>서술절</strong></td><td>(별도 표지 없음)</td><td>우리 학교가 [운동장이 좁<strong>다</strong>]</td><td class="note">2021 국회직</td></tr>
+    <tr><td><strong>인용절</strong></td><td>-고, -라고</td><td>그는 [집에 간다<strong>고</strong>] 했다</td><td class="note">자주 출제</td></tr>
+  </tbody>
+</table>
+
+<div class="cards" style="margin-top:10px">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>안긴문장 오답 — 2022 국회직</div>
+    <div class="cword" style="font-size:14px"><span class="bad">'그 사람이 정직함을 믿는다' = 부사절</span> ✗</div>
+    <div class="tip">'그 사람이 정직함'은 <span class="r">부사절</span> 아님 → <span class="g">명사절</span><br>'-음'은 명사형 전성어미 → 명사절 형성<br>문장에서 목적어 자리 차지 → 명사절 안긴문장</div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>홑문장 vs 겹문장 구분</div>
+    <div class="cword" style="font-size:14px">어제 빨간 모자를 샀다 = <span class="good">홑문장</span></div>
+    <div class="tip">주어+서술어 딱 하나 → <span class="g">홑문장</span><br>봄이 오니 꽃이 피었다 → 이어진 <span class="b">겹문장</span><br>우리집 앞마당에 장미꽃이 피었다 → <span class="g">홑문장</span><br><span class="tag ty">2020 군무원 출제</span></div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ⑨ 단어의 의미 -->
+<div class="sec-wrap" id="s9">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--purple-bg)">💡</div>
+  <div><div class="sec-num">Section 09</div><h2>단어의 의미 · 중심의미·주변의미 <span class="freq freq-2">★★ 빈출</span></h2></div>
+  <span class="sec-count">12항목</span>
+</div>
+
+<div class="rule">
+  <div class="rule-t">📌 다의어 vs 동음이의어</div>
+  <div class="rule-b">
+    <strong class="b">다의어</strong>: 하나의 단어가 여러 의미 → 사전에 하나의 표제어로 수록<br>
+    &nbsp;&nbsp;예) <strong>손</strong>: ① 신체 부위 ② 사람의 힘/노동 ③ 영향/권력 ④ 일손(인력)<br>
+    <strong class="g">동음이의어</strong>: 소리는 같지만 완전히 다른 단어 → 사전에 별개 표제어<br>
+    &nbsp;&nbsp;예) <strong>고르다¹</strong>(선택) / <strong>고르다²</strong>(평평하게) / <strong>고르다³</strong>(균일한)
+  </div>
+</div>
+
+<div class="cat-hd" style="background:var(--purple-bg);border-color:var(--purple-border);color:var(--purple)">
+  📋 의미 확장 — 물리적 의미 → 추상적 의미 (2022 국회직 출제)
+</div>
+<div class="cards">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>중심의미 vs 주변의미</div>
+    <div class="cword" style="font-size:14px">물이 낮은 곳으로 흐른다 → <span class="good">중심</span></div>
+    <div class="tip"><span class="b">중심</span>(물리적): '물은 낮은 지대로 흐른다'<br><span class="g">주변</span>(추상적): '환경에 대한 관심도가 <strong>낮다</strong>'<br>물리적 공간 → 추상화 방향으로 의미 확장 <span class="tag ty">2022 국회직</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>'고르다' 3가지 구별</div>
+    <div class="cword" style="font-size:14px">선택·평평·균일 → 동음이의어</div>
+    <div class="tip"><span class="b">고르다¹</span>: 여럿 중 선택 → '사전에서 <strong>골라</strong> 써'<br><span class="g">고르다²</span>: 평평하게 / 손질 → '흙을 <strong>골라</strong> 놓았다'<br><span class="o">고르다³</span>: 균일한 상태 → '날씨가 <strong>고른</strong>'<br><span class="tag ty">2021 군무원 연속 출제</span></div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ⑩ 국어사 -->
+<div class="sec-wrap" id="s10">
+<div class="divider"></div>
+<section>
+<div class="sec-title">
+  <div class="sec-icon" style="background:var(--gold-bg)">📜</div>
+  <div><div class="sec-num">Section 10</div><h2>국어사 주요 변화 <span class="freq freq-2">★★ 빈출</span></h2></div>
+  <span class="sec-count">14항목</span>
+</div>
+
+<div class="cat-hd" style="background:var(--gold-bg);border-color:var(--gold-border);color:var(--gold)">
+  📅 국어사 연대별 핵심 변화 — 2023 국회직 직접 출제
+</div>
+<table class="mt">
+  <thead><tr><th>변화</th><th>시기</th><th>내용</th><th>비고</th></tr></thead>
+  <tbody>
+    <tr><td><strong>구개음화</strong></td><td>17세기 이후</td><td>ㄷ·ㅌ이 ㅣ 앞에서 ㅈ·ㅊ으로</td><td>기름→지름, 디다→지다</td></tr>
+    <tr><td><strong>아래아(ㆍ) 소실</strong></td><td>중세→근대</td><td>ㆍ(아래아) 소실, 현재 제주방언에 흔적</td><td>2023 국회직 출제</td></tr>
+    <tr><td><strong>주격조사 '가'</strong></td><td>17세기 이후</td><td>'가'가 주격조사로 사용되기 시작</td><td>이전엔 '이'만 사용</td></tr>
+    <tr><td><strong>종성 ㅅ→ㄷ</strong></td><td>근대 국어</td><td>중세: 'ㄷ'과 'ㅅ' 구분, 근대: ㅅ→ㄷ으로 통일</td><td>2023 국회직 출제</td></tr>
+    <tr><td><strong>객체높임→상대높임</strong></td><td>중세→근대</td><td>중세의 객체높임법이 점차 상대높임법으로 기능 전환</td><td>2023 국회직 출제</td></tr>
+    <tr><td><strong>방점 소실</strong></td><td>16세기 이후</td><td>성조(방점) 소실, 성조언어→비성조언어</td><td>중세국어 특징</td></tr>
+  </tbody>
+</table>
+
+<div class="cards" style="margin-top:10px">
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="bad-mark">✗</span>자주 나오는 오답 선택지</div>
+    <div class="cword" style="font-size:14px"><span class="bad">중세국어 객체높임→상대높임 변화</span></div>
+    <div class="tip">실제로는 <span class="r">객체높임법이 약화되고 상대높임법 발달</span><br>'중세의 객체 높임법이 상대 높임법으로 변화'는 <span class="r">틀린 선택지</span><br>정확히는: 객체높임이 <strong>약화</strong>·<strong>변형</strong>된 것 <span class="tag ty">2023 국회직 오답</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>중세 국어 특징 5가지</div>
+    <div class="cword" style="font-size:14px">중세국어 핵심 특징 암기</div>
+    <div class="tip">① <span class="b">방점</span>(성조) 존재<br>② <span class="b">아래아(ㆍ)</span> 존재<br>③ 어두자음군(<strong>ㅺ, ㅼ</strong>) 존재<br>④ <span class="b">주격조사 '이'</span>만 사용 (가 없음)<br>⑤ 종성에 <strong>ㅅ·ㄷ 구분</strong> 존재</div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>중세 국어 언어 표기 해석</div>
+    <div class="cword" style="font-size:14px">써 잇노라 → 쓰고 있다</div>
+    <div class="tip">중세국어 '-어 잇-' = 현대어 '<strong>-고 있-</strong>' (진행상)<br>'닫 드러라' = '닻 들어라' (어휘 변화)<br>받침 표기는 당시 <span class="b">발음대로</span> 적지 않고 형태 유지<br><span class="tag ty">2023 군무원 출제</span></div>
+  </div>
+  <div class="card" onclick="toggleDone(this)">
+    <div class="card-q"><span class="ok-mark">○</span>조사 '으란' 해석</div>
+    <div class="cword" style="font-size:14px">'반찬으란' → 현대어 '<span class="good">반찬이랑</span>'</div>
+    <div class="tip">중세국어 조사 '으란/란' = 현대어 조사 '<strong>이랑·와/과</strong>'<br>나열 또는 선택의 의미<br><span class="tag ty">2023 군무원 출제</span></div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- FOOTER -->
+<div class="sec-wrap" style="padding-bottom:40px;text-align:center">
+  <div class="divider"></div>
+  <div style="padding:28px;background:var(--bg2);border:1.5px solid var(--border);border-radius:14px">
+    <div style="font-size:28px;margin-bottom:8px">⚙️</div>
+    <div style="font-size:16px;font-weight:900;margin-bottom:6px">문법 학습 진행 상황</div>
+    <div style="font-size:13px;color:var(--text2);margin-bottom:14px">카드를 클릭하면 완료 표시됩니다</div>
+    <div style="font-size:34px;font-weight:900;font-family:'JetBrains Mono',monospace;color:var(--blue)" id="fPct">0%</div>
+    <div style="font-size:12px;color:var(--text3);margin-top:4px">완료율</div>
+  </div>
+</div>
+
+<script>
+function toggleDone(card){
+  card.classList.toggle('done');
+  updateProgress();
+}
+function updateProgress(){
+  const all=document.querySelectorAll('.card');
+  const done=document.querySelectorAll('.card.done');
+  const pct=Math.round(done.length/all.length*100);
+  document.getElementById('pNum').textContent=done.length;
+  document.getElementById('pTotal').textContent=all.length;
+  document.getElementById('pFill').style.width=pct+'%';
+  document.getElementById('fPct').textContent=pct+'%';
+  try{
+    const s={};
+    all.forEach((c,i)=>{s[i]=c.classList.contains('done')});
+    sessionStorage.setItem('grammar_prog',JSON.stringify(s));
+  }catch(e){}
+}
+function resetAll(){
+  if(!confirm('모든 학습 진도를 초기화할까요?'))return;
+  document.querySelectorAll('.card.done').forEach(c=>c.classList.remove('done'));
+  updateProgress();
+  try{sessionStorage.removeItem('grammar_prog')}catch(e){}
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  const all=document.querySelectorAll('.card');
+  document.getElementById('pTotal').textContent=all.length;
+  try{
+    const s=JSON.parse(sessionStorage.getItem('grammar_prog')||'{}');
+    all.forEach((c,i)=>{if(s[i])c.classList.add('done')});
+  }catch(e){}
+  updateProgress();
+});
+document.querySelectorAll('.nav-btn').forEach(b=>{
+  b.addEventListener('click',e=>{
+    e.preventDefault();
+    const id=b.getAttribute('href').slice(1);
+    const el=document.getElementById(id);
+    if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+</script>
+</body>
+</html>
